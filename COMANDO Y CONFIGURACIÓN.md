@@ -26,6 +26,8 @@ LS -d : Muestra solamente el nombre del subdirectorio, sin entrar en él ni dar 
 
 **LS** -s : muestra delante del nombre del fichero el tamaño en kilobytes del mismo.
 
+**LS** -t : muestra ordenado por la fecha de última modificación.
+
 "Chown" : Cambia el propietario de un archivo.|| Sintaxis: chown nom_propietario nom_archivo.
 
 "Chmod" : Utilizado para cambiar la proteción o permisos de accesos a los archivos. r: lectura, w :escritura, x: ejecución +: añade permisos -:quita permisos u:usuario g:grupo del usuario o:otros || Sintaxis: chmod permisos nom_archivo.
