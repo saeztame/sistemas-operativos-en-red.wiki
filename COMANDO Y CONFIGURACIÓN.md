@@ -42,3 +42,16 @@ LS -d : Muestra solamente el nombre del subdirectorio, sin entrar en él ni dar 
 /etc/interfaces : Define las interfaces de red.
 
 /etc/environment : El archivo /etc/environment contiene variables que especifican el entorno básico de todos los procesos.
+
+**1. #El interfaz loopback#**
+
+    El interfaz loopback es un interfaz virtual que no existe físicamente en el equipo, pero que realiza 
+todas las funciones de un interfaz normal. Se pueden crear tantos interfaces loopback como se quiera.
+Un interfaz loopback tiene las siguientes características:
+
+· Siempre está activo (UP), a menos que se deshabilite expresamente con el comando
+DISABLE (ver manual DM704 “Configuración y Monitorización”).
+· Los paquetes destinados al interfaz loopback se procesarán localmente.
+· Los paquetes enrutados a través del interfaz loopback (no destinados al propio interfaz) 
+simplemente se descartarán, sin causar ningún tipo de error.
+· Nunca se recibirá tráfico a través de un interfaz loopback.
