@@ -31,3 +31,14 @@ LS -d : Muestra solamente el nombre del subdirectorio, sin entrar en él ni dar 
 "Chown" : Cambia el propietario de un archivo.|| Sintaxis: chown nom_propietario nom_archivo.
 
 "Chmod" : Utilizado para cambiar la proteción o permisos de accesos a los archivos. r: lectura, w :escritura, x: ejecución +: añade permisos -:quita permisos u:usuario g:grupo del usuario o:otros || Sintaxis: chmod permisos nom_archivo.
+
+
+#CONFIGURACIÓN#
+
+/etc/hosts : Es usado por el sistema operativo para guardar la correspondencia entre dominios de Internet y direcciones IP.
+
+/etc/hostname: Muestra o establece el nombre actual sel sistema. 
+
+/etc/interfaces : Define las interfaces de red.
+
+/etc/environment : El archivo /etc/environment contiene variables que especifican el entorno básico de todos los procesos.
