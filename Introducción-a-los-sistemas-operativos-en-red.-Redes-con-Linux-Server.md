@@ -9,6 +9,7 @@
 3 relevantes cuestiones:
 
 Login as: Alejandro (nombre de usuario)
+
 password: contraseña de la cuenta
 
 ![](http://i.gyazo.com/b1c7e5ccae154dc44bb527373c83d970.png)
