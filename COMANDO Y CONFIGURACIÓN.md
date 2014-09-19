@@ -1,6 +1,6 @@
 #COMANDOS#
 
-**"WHO" **: Lista quienes están conectado al servidor, con nombre de usuario, tiempo de conexión y el computador remoto desde donde se conecta.|| Sintaxis: who / w.
+**WHO**: Lista quienes están conectado al servidor, con nombre de usuario, tiempo de conexión y el computador remoto desde donde se conecta.|| Sintaxis: who / w.
 
 **WHOAMI** :  Escribe su nombre de usuario en pantalla.|| Sintaxis: whoami. X
 
@@ -22,13 +22,13 @@
 
 **LS** -l : Muestra un listado en el formato largo, con información de permisos, número de enlaces asociados al archivo, usuario, grupo, tamaño y fecha de última modificación además del nombre.
 
-LS -d : Muestra solamente el nombre del subdirectorio, sin entrar en él ni dar un listado del contenido.
+**LS -d **: Muestra solamente el nombre del subdirectorio, sin entrar en él ni dar un listado del contenido.
 
 **LS** -s : muestra delante del nombre del fichero el tamaño en kilobytes del mismo.
 
 **LS** -t : muestra ordenado por la fecha de última modificación.
 
-"Chown" : Cambia el propietario de un archivo.|| Sintaxis: chown nom_propietario nom_archivo.
+**"Chown"** : Cambia el propietario de un archivo.|| Sintaxis: chown nom_propietario nom_archivo.
 
 "Chmod" : Utilizado para cambiar la proteción o permisos de accesos a los archivos. r: lectura, w :escritura, x: ejecución +: añade permisos -:quita permisos u:usuario g:grupo del usuario o:otros || Sintaxis: chmod permisos nom_archivo.
 
