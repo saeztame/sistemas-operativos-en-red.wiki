@@ -1,1 +1,1 @@
-LA NAT (vmware):
+LA NAT (vmware): https://www.youtube.com/watch?v=tzzR76oDbhs
