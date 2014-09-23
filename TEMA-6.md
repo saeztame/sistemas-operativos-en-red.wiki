@@ -1,5 +1,4 @@
 **1. Introducción a los SO en red. Linux en red**
-***
 
 
 Linux Ubuntu tiene dos distribuciones disponibles diferentes, pero con funcionalidad similares:
