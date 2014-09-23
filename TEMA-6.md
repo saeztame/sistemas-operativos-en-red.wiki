@@ -3,6 +3,7 @@
 Linux Ubuntu tiene dos distribuciones disponibles diferentes, pero con funcionalidad similares:
 
 **· Ubuntu Desktop**
+
 **· Ubuntu Server**
 
 En un entorno de red Linux podemos diferenciar claramente dos componentes:
