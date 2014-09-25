@@ -33,8 +33,7 @@ Las características más importantes que aportan los SO en red, son los siguien
 
 · Gestión de la red
 
-1.2
-1.3
+1.3. Sistema de archivos en Linux Ubuntu Server
 2.
 
 "sudo do-release-upgrade":
