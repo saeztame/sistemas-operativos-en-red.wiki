@@ -1,5 +1,6 @@
 1.INICIO DE SESION Y CIERRE DE UBUNTU SERVER
 2.INSTALACION DE SOFTWARE DE RED EN UBUNTU SERVER
+
 **- Samba:** Es una reimplementación del protocolo de compartición de archivos e impresoras de Windows. Actualmente llamado CIFS, se utiliza en sistemas de tipo UNIX. De esta forma conseguimos que ordenadores MAC OS e incluso UNIS se vean en una red de equipos Windows.
 
 **- DNS Server:** (Domain Name System) o sistema de nombres de dominio, es un sistema de nomenclatura jerárquica para ordenadores, servicios o cualquier recurso conectado a internet o red privada.
