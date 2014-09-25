@@ -1,6 +1,6 @@
-1.INICIO DE SESION Y CIERRE DE UBUNTU SERVER
+**1.INICIO DE SESION Y CIERRE DE UBUNTU SERVER**
 
-2.INSTALACION DE SOFTWARE DE RED EN UBUNTU SERVER
+**2.INSTALACION DE SOFTWARE DE RED EN UBUNTU SERVER**
 
 **- Samba:** Es una reimplementación del protocolo de compartición de archivos e impresoras de Windows. Actualmente llamado CIFS, se utiliza en sistemas de tipo UNIX. De esta forma conseguimos que ordenadores MAC OS e incluso UNIS se vean en una red de equipos Windows.
 
@@ -8,7 +8,7 @@
 
 **- Print Server:** (servidor de impresoras), es un servicio que permite hacer que un equipo sea el que administre de forma centralizada las impresoras de una red.
 
-**3. Conexión al servidor Linux por SSH.**
+**3. CONEXION AL SERVIDOR LINUX POR SSH.**
 
 - Openssh-server: (Secure SHell) es el denominado intérprete de órdenes seguro. Es el nombre de un protocolo y del programa que lo implementa, y se utiliza normalmente para acceder remotamente a otros equipos de la red a través de TCP/IP por el puerto de comunicaciones 22.
 
