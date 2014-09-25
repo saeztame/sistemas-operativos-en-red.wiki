@@ -1,4 +1,5 @@
 1.INICIO DE SESION Y CIERRE DE UBUNTU SERVER
+
 2.INSTALACION DE SOFTWARE DE RED EN UBUNTU SERVER
 
 **- Samba:** Es una reimplementación del protocolo de compartición de archivos e impresoras de Windows. Actualmente llamado CIFS, se utiliza en sistemas de tipo UNIX. De esta forma conseguimos que ordenadores MAC OS e incluso UNIS se vean en una red de equipos Windows.
