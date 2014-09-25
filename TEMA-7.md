@@ -16,6 +16,7 @@ Lo primero que debemos hacer es asignarle una contraseña válida al usuario roo
 **- Openssh-server:** (Secure SHell) es el denominado intérprete de órdenes seguro. Es el nombre de un protocolo y del programa que lo implementa, y se utiliza normalmente para acceder remotamente a otros equipos de la red a través de TCP/IP por el puerto de comunicaciones 22.
 
 **3. CONEXION AL SERVIDOR LINUX POR SSH.**
+![](http://i.gyazo.com/2594e07b177bfbc44da1c9e64db3372e.png)
 
 
 
