@@ -1,4 +1,8 @@
 **1.INICIO DE SESION Y CIERRE DE UBUNTU SERVER**
+1.1 Configurar el inicio de sesión para root.
+
+Lo primero que debemos hacer es asignarle una contraseña válida al usuario root del equipo.
+ ejemplo: "-$ sudo passwd root"
 
 **2.INSTALACION DE SOFTWARE DE RED EN UBUNTU SERVER**
 
