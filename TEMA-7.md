@@ -39,11 +39,9 @@ http://gyazo.com/2926d8aca94b9d728067218ccc440fc9
 
 ![](http://i.gyazo.com/a068775c064f397fd17f206e426bfc0d.png)
 
-* Otros:
 
-![](http://i.gyazo.com/65a781ddcd13eedfbf7168a1c5ab2e22.png)
 
-http://gyazo.com/65a781ddcd13eedfbf7168a1c5ab2e22
+
 
 Si aún estás interesado en utilizar la cuenta root en tu servidor, sigue los pasos descritos a continuación:
 
@@ -71,5 +69,25 @@ Para deshabilitar la cuenta root, ejecuta el siguiente comando:
 
 Para conocer más acerca de sudo, te recomiendo leer el manual ejecutando el comando "sudo man".
 
+
+**4.5 Gestión de grupos.**
+
+http://gyazo.com/65a781ddcd13eedfbf7168a1c5ab2e22
+
+**Comandos:**
+***
+
+
+**- /etc/passwd:** Contiene información sobre cada usuario, (ID, grupo principal, descripción, directorio..).
+
+**- /etc/shadow:** Contiene los passwords encriptados de los usuarios cuando se emplean shadow passwords.
+
+**- /etc/group:** Contiene los grupos y los miembros de cada grupo, excepto para el grupo principal, que aparece en /etc/passwd.
+
+**- /etc/skel:** Directorio que contiene el contenido del directorio de los nuevos usuarios.
+
 - Usuario / password, configurar SSH
+
+
+
 
