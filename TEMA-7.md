@@ -45,6 +45,27 @@ http://gyazo.com/2926d8aca94b9d728067218ccc440fc9
 
 http://gyazo.com/65a781ddcd13eedfbf7168a1c5ab2e22
 
+Si aún estás interesado en utilizar la cuenta root en tu servidor, sigue los pasos descritos a continuación:
+
+Ejecuta el siguiente comando para asignar una nueva contraseña a la cuenta root:
+
+"sudo passwd"
+
+sudo preguntará por tu contraseña y posteriormente te pedirá que ingreses una nueva contraseña para root como se muestra a continuación:
+
+"[sudo] password for username: (ingresa tu propia contraseña)"
+
+"Enter new UNIX password: (ingresa una nueva contraseña para root)"
+
+"Retype new UNIX password: (repite la nueva contraseña para root)"
+
+"passwd: password updated successfully"
+
+Para deshabilitar la cuenta root, ejecuta el siguiente comando:
+
+"sudo passwd -l root"
+
+Para conocer más acerca de sudo, te recomiendo leer el manual ejecutando el comando "sudo man".
 
 - Usuario / password, configurar SSH
 
