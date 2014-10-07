@@ -21,6 +21,9 @@ Lo primero que debemos hacer es asignarle una contraseña válida al usuario roo
 
 
 
+**4. Usuarios en Linux Server**
+
+Hay que tener en cuenta que todos los usuarios que vamos a gestionar en este S0 son usuarios locales del sistema, es decir, su gestión, alta, baja y modificación solamente afectarán al equipo en el que estemos gestionando estos usuarios, pero no al resto de equipos de la red.
 - Usuario / password, configurar SSH
 
 
