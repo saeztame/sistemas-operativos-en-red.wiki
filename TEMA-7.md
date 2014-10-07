@@ -43,6 +43,8 @@ http://gyazo.com/2926d8aca94b9d728067218ccc440fc9
 
 ![](http://i.gyazo.com/65a781ddcd13eedfbf7168a1c5ab2e22.png)
 
+http://gyazo.com/65a781ddcd13eedfbf7168a1c5ab2e22
+
 
 - Usuario / password, configurar SSH
 
