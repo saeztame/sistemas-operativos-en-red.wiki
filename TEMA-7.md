@@ -29,7 +29,7 @@ Hay que tener en cuenta que todos los usuarios que vamos a gestionar en este S0 
 
 http://gyazo.com/3bdf3ef1f7a70eda25a54282f6584301
 
-![]http://i.gyazo.com/3bdf3ef1f7a70eda25a54282f6584301.png)
+![](http://i.gyazo.com/3bdf3ef1f7a70eda25a54282f6584301.png)
 
 
 - Usuario / password, configurar SSH
