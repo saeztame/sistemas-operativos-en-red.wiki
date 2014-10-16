@@ -1,0 +1,1 @@
+Error GPG- un archivo que tengo una llave publica y de error ( pero podriamos seguir instalando)
