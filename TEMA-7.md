@@ -86,7 +86,21 @@ http://gyazo.com/65a781ddcd13eedfbf7168a1c5ab2e22
 
 **- /etc/skel:** Directorio que contiene el contenido del directorio de los nuevos usuarios.
 
-- Usuario / password, configurar SSH
+ - Passwd root:
+
+ - sudo halt:
+
+ - Sudo poweroff
+
+ - Sudo reboot:
+
+ - Sudo shutdown -c: 
+
+ -
+
+
+
+
 
 
 
