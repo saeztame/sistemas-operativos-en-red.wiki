@@ -86,17 +86,18 @@ http://gyazo.com/65a781ddcd13eedfbf7168a1c5ab2e22
 
 **- /etc/skel:** Directorio que contiene el contenido del directorio de los nuevos usuarios.
 
- - Passwd root:
 
- - sudo halt:
+ - Passwd root: Cambiar/saber la password del Super administrador.
 
- - Sudo poweroff
+ - sudo halt: Sirve para apagar el equipo.
 
- - Sudo reboot:
+ - Sudo poweroff: Esto también apaga el ordenador.
+
+ - Sudo reboot: Reinicia el sistema.
 
  - Sudo shutdown -c: 
 
- -
+
 
 
 
