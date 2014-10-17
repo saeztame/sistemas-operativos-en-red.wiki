@@ -6,3 +6,4 @@ Vocabulario:
 - Instalar owncloud
 - Instalar Noip
 - owncloud cliente
+- Shutdown
