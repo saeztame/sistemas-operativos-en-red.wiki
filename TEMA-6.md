@@ -34,7 +34,9 @@ Las características más importantes que aportan los SO en red, son los siguien
 · Gestión de la red
 
 **1.3. Sistema de archivos en Linux Ubuntu Server**
-2.
 
-"sudo do-release-upgrade":
+**2. Instalación de Linux ubuntu Server**
 
+"sudo do-release-upgrade": para actualizar nuestra versión Ubuntu.
+
+http://sliceoflinux.wordpress.com/2010/06/15/instalar-ubuntu-server-10-04-lts/
