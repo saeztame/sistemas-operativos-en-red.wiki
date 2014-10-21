@@ -1,14 +1,26 @@
 **1.¿ Puede iniciar root sesión en el equipo directamente?**
 
+Si, pero no es recomendable.
+
 **2.¿ Qúe significa un $ al final del prompt del símbolo del sistema en Linux?**
+
+Es un símbolo de espera de ordenes. Al tenerlo podras manejar la terminal como usuario sin privilegios.
 
 **3.¿ Y si aparece el carácter #?**
 
-**4 Di al menos dos formas de apagar el equipo si hemos iniciado sesión como roo.**
+Pues te indica que eres el administrador del SO, de la terminal..
+
+**4 Di al menos dos formas de apagar el equipo si hemos iniciado sesión como root.**
+
+sudo shutdown -h now (apagar el equipo ahora) o sudo shutdown -h + (tiempo-deseado).
 
 **5.¿ Puede cualquier usuario programar el apagado del SO?**
 
+Poniendo Sudo...shutdown -h now, debería de poder.
+
 **6.¿ Los comandos shutdown y reboot pueden utilizarse para lo mismo?**
+
+Podríamos decir que los dos nos servirían para lo mismo, pero no son el mismo.
 
 **7. ¿Qué hay que tener configurado en el equipo Linux Server para poder instalar paquetes adicionales?**
 
