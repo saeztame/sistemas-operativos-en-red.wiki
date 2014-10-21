@@ -42,13 +42,19 @@ Common Unix Printing System (Sistema de impresión común de Unix, abreviado CUP
 
 **12.¿ Es lo mismo iniciar sesión en modo local que en modo remoto?**
 
-
+No tendrás todas las mismas herramientas.
 
 **13. ¿ Cuál es el protocolo que se utiliza para iniciar sesión en forma remota en un equipo Linux Server?**
 
+Telnet, que sirve para simular la terminal remota.
+
 **14.¿ Qué herramienta se utiliza habitualmente para iniciar sesión en forma remota en Linux Server?**
 
+- VMware Player.
+
 **15.¿ Es lo mismo iniciar sesión con Telnet que con SSH?**
+
+Si,pero telnet utiliza el puerto 23 y SSH el puerto 22.
 
 **16.¿ Si iniciamos sesion con un usuario estándar de forma remota en Linux Server, ¿podremos instalar software en Linux Server?**
 
