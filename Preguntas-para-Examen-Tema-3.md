@@ -28,9 +28,13 @@ Podríamos decir que los dos nos servirían para lo mismo, pero no son el mismo.
 
 **8.¿ Cómo podemos saber qué puertos están abiertos en un equipo Linux Server?**
 
+ sudo netstat -lp -inet 
+
 **9.¿ Qué paquetes son estrictamente necesarios para instalar la compartición de archivos y compatibilidad con Windows?**
 
 **10.¿ Es necesario reiniciar equipo tras instalar Samba?**
+
+Si, hay que hacerlo con el comando /samba restart
 
 **11.¿ Qué significa CUPS?**
 
