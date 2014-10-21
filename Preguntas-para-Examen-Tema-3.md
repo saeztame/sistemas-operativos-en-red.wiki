@@ -67,3 +67,5 @@ Si,pero telnet utiliza el puerto 23 y SSH el puerto 22.
 **20.¿ Puede un grupo contener otros grupos?**
 
 **21.¿ Puede tener un usuario dos entradas en el fichero etc/passwd?**
+
+https://es.scribd.com/doc/47324061/Ejercicios-1-a-22
