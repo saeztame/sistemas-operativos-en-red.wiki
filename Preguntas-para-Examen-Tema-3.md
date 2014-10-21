@@ -24,6 +24,8 @@ Podríamos decir que los dos nos servirían para lo mismo, pero no son el mismo.
 
 **7. ¿Qué hay que tener configurado en el equipo Linux Server para poder instalar paquetes adicionales?**
 
+
+
 **8.¿ Cómo podemos saber qué puertos están abiertos en un equipo Linux Server?**
 
 **9.¿ Qué paquetes son estrictamente necesarios para instalar la compartición de archivos y compatibilidad con Windows?**
@@ -32,7 +34,11 @@ Podríamos decir que los dos nos servirían para lo mismo, pero no son el mismo.
 
 **11.¿ Qué significa CUPS?**
 
+Common Unix Printing System (Sistema de impresión común de Unix, abreviado CUPS) es un sistema de impresión modular para sistemas operativos de tipo Unix.
+
 **12.¿ Es lo mismo iniciar sesión en modo local que en modo remoto?**
+
+
 
 **13. ¿ Cuál es el protocolo que se utiliza para iniciar sesión en forma remota en un equipo Linux Server?**
 
