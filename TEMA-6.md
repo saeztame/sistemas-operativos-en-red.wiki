@@ -66,3 +66,5 @@ Editaremos el fichero:
 - auto eth0: indica que se levantará la interfaz de ethernet0 (eth0) con el inicio del sistema.
 
 - iface eth0 inet dhcp: la dirección de red será asignada por un servidor DHCP.
+
+http://i.gyazo.com/aab8a3b18bad41d222fbf8b9d997ae5b.png
