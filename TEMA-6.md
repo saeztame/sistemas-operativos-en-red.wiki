@@ -67,4 +67,4 @@ Editaremos el fichero:
 
 - iface eth0 inet dhcp: la dirección de red será asignada por un servidor DHCP.
 
-http://i.gyazo.com/aab8a3b18bad41d222fbf8b9d997ae5b.png
+![](http://i.gyazo.com/aab8a3b18bad41d222fbf8b9d997ae5b.png)
