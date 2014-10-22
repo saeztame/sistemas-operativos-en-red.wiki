@@ -40,3 +40,29 @@ Las características más importantes que aportan los SO en red, son los siguien
 "sudo do-release-upgrade": para actualizar nuestra versión Ubuntu.
 
 http://sliceoflinux.wordpress.com/2010/06/15/instalar-ubuntu-server-10-04-lts/
+
+**3. Personalización del Servidor Linux**
+
+**3.1 Cambiar o configurar el nombre de equipo**
+
+Para configurar el nombre de equipo etc...
+
+       · "sudo nano /etc/hosts"
+
+Después: · " sudo nano /etc/hostname"
+
+**3.2 Cambiar o configurar la red de equipo**
+
+Editaremos el fichero:
+
+      · "Sudo nano /etc/network/interfaces"
+
+* Parámetros que te pueden salir en la terminal: 
+
+- auto lo: indica que se levantará la interfaz de loopback de forma automática durante el inicio del sistema.
+
+- iface lo inet loopback: indica que la interfaz lo es la de loopback.
+
+- auto eth0: indica que se levantará la interfaz de ethernet0 (eth0) con el inicio del sistema.
+
+- iface eth0 inet dhcp: la dirección de red será asignada por un servidor DHCP.
