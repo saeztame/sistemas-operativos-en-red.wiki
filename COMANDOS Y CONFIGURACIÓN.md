@@ -43,9 +43,12 @@
 
 /etc/environment : El archivo /etc/environment contiene variables que especifican el entorno básico de todos los procesos.
 
-GREP:
+**GREP:** El comando grep nos permite buscar, dentro de los archivos, las líneas que concuerdan con un patrón. Bueno, si no especificamos ningún nombre de archivo, tomará la entrada estándar, con lo que podemos encadenarlo con otros filtros. Por defecto, grep imprime las líneas encontradas en la salida estándar. Es decir, que podemos verlo directamente la pantalla, o redireccionar la salida estándar a un archivo. 
 
 ![](http://i.gyazo.com/e37d370dfc5e8cd40fa2d55dff00fa33.png)
+
+![](http://i.gyazo.com/f97dac3d3f5f85b08c22dc4d958ab816.png)
+
 
 **1. #El interfaz loopback#**
 
