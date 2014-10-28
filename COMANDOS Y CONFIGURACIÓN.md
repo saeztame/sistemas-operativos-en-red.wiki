@@ -45,7 +45,7 @@
 
 GREP:
 
-[]!(http://i.gyazo.com/e37d370dfc5e8cd40fa2d55dff00fa33.png)
+![](http://i.gyazo.com/e37d370dfc5e8cd40fa2d55dff00fa33.png)
 
 **1. #El interfaz loopback#**
 
