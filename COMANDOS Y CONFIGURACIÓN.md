@@ -43,6 +43,10 @@
 
 /etc/environment : El archivo /etc/environment contiene variables que especifican el entorno básico de todos los procesos.
 
+GREP:
+
+[]!(http://i.gyazo.com/e37d370dfc5e8cd40fa2d55dff00fa33.png)
+
 **1. #El interfaz loopback#**
 
     El interfaz loopback es un interfaz virtual que no existe físicamente en el equipo, pero que realiza 
