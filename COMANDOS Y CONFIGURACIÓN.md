@@ -14,6 +14,10 @@
 
 **"LS"** : Lista los archivos y directorios dentro del directorio de trabajo.|| Sintaxis: ls.
 
+**sudo cat /etc/passwd**:
+
+muestra usuario/cuentas con contraseña
+
 **LS** : ls archivo1 archivo2 archivo3 ... subdir1 subdir2 subdir3 ... : muestra un listado de los archivos y subdirectorios especificados en la línea de órdenes. Para los archivos muestra el nombre solamente (o más información si se emplea alguna opción como -l ) y para los subdirectorios muestra todos los archivos incluidos en el subdirectorio.
 
 **LS** -a" : Muestra los archivos ocultos.
