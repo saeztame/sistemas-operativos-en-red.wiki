@@ -58,13 +58,22 @@ Si,pero telnet utiliza el puerto 23 y SSH el puerto 22.
 
 **16.¿ Si iniciamos sesion con un usuario estándar de forma remota en Linux Server, ¿podremos instalar software en Linux Server?**
 
+No, solo el administrador podrá cuando se encuentra de formafísica en el equipo
+
 **17. Si eliminamos un grupo, ¿que ocurre con los usuarios que pertenecen al mismo?**
+
+No podemos borrar un grupo, hasta que quede completamente vacío de miembros dentro del mismo, mientras quede 1 no podríamos borrarlos, así que los borramos todos y posteriormente el grupo.
 
 **18.¿ Qué comandos se utilizan para gestionar contraseñas?**
 
+sudo passwd root
+sudo passwd
+e incluso: sudo change *(para dias, meses , años)
 **19.¿ Qué características tienen los usuarios que pertenecen al grupo admin?**
 
 **20.¿ Puede un grupo contener otros grupos?**
+
+
 
 **21.¿ Puede tener un usuario dos entradas en el fichero etc/passwd?**
 
