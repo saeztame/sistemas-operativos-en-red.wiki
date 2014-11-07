@@ -69,10 +69,12 @@ No podemos borrar un grupo, hasta que quede completamente vacío de miembros den
 sudo passwd root
 sudo passwd
 e incluso: sudo change *(para dias, meses , años)
+
 **19.¿ Qué características tienen los usuarios que pertenecen al grupo admin?**
 
 **20.¿ Puede un grupo contener otros grupos?**
 
+NO
 
 
 **21.¿ Puede tener un usuario dos entradas en el fichero etc/passwd?**
