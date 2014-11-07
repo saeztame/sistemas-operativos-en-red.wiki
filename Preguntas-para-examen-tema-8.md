@@ -12,14 +12,27 @@ si, sería necesario ya que contiene herramientas para poder acceder a otro equi
 
 **4.¿Se puede administrar Samba sin instalar SWAT?**
 
+Si se puede, SWAT es una herramienta de administración web.
+
 **5.¿La contraseña de root para administrar SWAT, ¿tiene que ser obligatoriamente la misma que la que se utiliza para entrar en el sistema?**
 
+Preferiblemente si, pero no es obligatorio
+
 **6.¿Que usuarios pueden hacer que un equipo Linux se convierta en controlador de dominio?**
+
+Usuario root
 
 **7.¿Con qué comando se establecen contraseñas para los usuarios que desean administrar SWAT?**
 
 **8.¿De que forma se puede administrar SWAT desde otro equipo de la red?**
 
+Con Webmin
+
 **9.¿En qué ubicación podemos encontrar el fichero de configuración smb.conf de Samba?**
 
+$ /etc/samba
+
 **10.¿Qué indican los caracteres # y ; en el fichero smb.conf?**
+
+# = significa que la frase es comentada y no ejecutada
+; = se ejecuta/guarda el comando escrito
