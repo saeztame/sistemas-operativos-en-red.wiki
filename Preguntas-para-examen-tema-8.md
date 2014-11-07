@@ -34,5 +34,26 @@ $ /etc/samba
 
 **10.¿Qué indican los caracteres # y ; en el fichero smb.conf?**
 
-# = significa que la frase es comentada y no ejecutada
-; = se ejecuta/guarda el comando escrito
+cuando es # -> significa que la frase es comentada y no ejecutada.
+
+cuando es ; -> se ejecuta/guarda el comando escrito.
+
+11.¿Que significa cada una de las partes de esta línea: http://localhost:901?
+
+Es el modo de controlar samba mediante sitio web con el SWAT
+
+12. ¿Puede cualquier usuario administrar SWAT?
+
+13.¿En que parte de SWAT podemos modificar la configuración del servidor Samba?
+
+14.¿Qué significa cada uno de los siguientes parámetros en el fichero smb.con?
+
+a) workgroups: el nombre NetBios de dominio del equipo que queremos crear.
+
+b) netbios name: el nombre netBios del equipo pero que no es el de workgroup.
+
+c) security: permite configurar Samba como un servidor de autenticación para lo usuarios dados de alta como usuarios Samba.
+
+d) preferred master: con esta opción activamos que Samba será el controlador del dominio Maestro preferido en la red.
+
+e) domain logons: con esta opción habilitamos el soporte para que actúe como controlador de dominio, y se puedan validar clientes Windows.
