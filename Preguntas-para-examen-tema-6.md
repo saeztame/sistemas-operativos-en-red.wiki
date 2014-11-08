@@ -1,3 +1,47 @@
-1.Indica al menos dos desventajas de la utilización de equipos en una red con o sin servidor.
+**1.Indica al menos dos desventajas de la utilización de equipos en una red con o sin servidor.**
 
-2.¿Puede utilizarse cualquier versión de Linux Ubuntu como servidor red?
+**2.¿Puede utilizarse cualquier versión de Linux Ubuntu como servidor red?**
+
+**3.¿Podemos instalar Linux Server y Desktop Server en cualquier tipo de hardware? Indica los requerimientos mínimos de instalación para estos dos SO comparándolas entre sí.**
+
+**4.¿Qué sistema de archivos utilizaremos normalmente para instalar equipos en entorno Linux?**
+
+**5.Si utilizamos el sistema de archivos ext4 en servidores Linux, ¿qué ventajas y desventajas encontraremos respecto del sistema de archivos ext3?**
+
+**6.¿De que tipo son las particiones que pueden gestionar los SO de la familia Linux?**
+
+**7.¿Qué sistemas de archivos puede gestionar Linux en sus particiones?**
+
+**8.¿Puedo instalar un So Linux en una partición que no está activa?**
+
+**9.¿Se pueden redimensionar particiones durante el proceso de instalación en Linux Server? indica en que versión/es.**
+
+**10.¿Qué diferencia existe entre instalar el SO Linux Server de forma guiada o de forma manual?**
+
+**11.¿Es obligatorio la partición swap para instalar Linux Server?**
+
+**12.Indica para qué se instalan los siguientes servicios durante la instalación de Linux server: DNS, Samba, SSH y Print Server.**
+
+**13.¿Qué ocurre si durante el proceso de instalación de Linux Server instalamos un servicio que posteriormente no vamos a utilizar?**
+
+**14.¿Se pueden instalar posteriormente en Linux Server los servicios no instalados durante el proceso de instalación?**
+
+**15.¿Puede iniciar sesión el usuario root directamente en el sistema?**
+
+**16.Qué ocurre si durante la instalación de un paquete no ponemos el comando sudo?**
+
+**17.¿Qué ficheros es necesario retocar para cambiar el nombre al equipo?**
+
+**18.¿Qué fichero es el que contiene la configuración de IP del equipo?**
+
+**"sudo etc/network/interfaces"**
+
+**19.¿Qué dos valores son obligatorios para configurar la IP de un equipo en modo consola?**
+
+**20.¿Es obligatorio poner gateway en la configuración del fichero interfaces?**
+
+**21.¿Qué fichero es el que contiene la información referente a los repositorios y en qué ruta se encuentra? **
+
+22.¿Qué fichero es el que contiene la configuración de acceso a la red a través de proxy para los instaladores Linux?
+
+23.¿Qué aplicación hay que instalar para poder gestionar las actualizaciones automáticas?
