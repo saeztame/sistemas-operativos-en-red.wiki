@@ -40,8 +40,8 @@
 
 **20.¿Es obligatorio poner gateway en la configuración del fichero interfaces?**
 
-**21.¿Qué fichero es el que contiene la información referente a los repositorios y en qué ruta se encuentra? **
+**21.¿Qué fichero es el que contiene la información referente a los repositorios y en qué ruta se encuentra?**
 
-22.¿Qué fichero es el que contiene la configuración de acceso a la red a través de proxy para los instaladores Linux?
+**22.¿Qué fichero es el que contiene la configuración de acceso a la red a través de proxy para los instaladores Linux?**
 
-23.¿Qué aplicación hay que instalar para poder gestionar las actualizaciones automáticas?
+**23.¿Qué aplicación hay que instalar para poder gestionar las actualizaciones automáticas?**
