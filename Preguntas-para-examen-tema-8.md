@@ -38,15 +38,15 @@ cuando es # -> significa que la frase es comentada y no ejecutada.
 
 cuando es ; -> se ejecuta/guarda el comando escrito.
 
-11.¿Que significa cada una de las partes de esta línea: http://localhost:901?
+**11.¿Que significa cada una de las partes de esta línea: http://localhost:901?**
 
 Es el modo de controlar samba mediante sitio web con el SWAT
 
-12. ¿Puede cualquier usuario administrar SWAT?
+**12. ¿Puede cualquier usuario administrar SWAT?**
 
-13.¿En que parte de SWAT podemos modificar la configuración del servidor Samba?
+**13.¿En que parte de SWAT podemos modificar la configuración del servidor Samba?**
 
-14.¿Qué significa cada uno de los siguientes parámetros en el fichero smb.con?
+**14.¿Qué significa cada uno de los siguientes parámetros en el fichero smb.conf?**
 
 a) workgroups: el nombre NetBios de dominio del equipo que queremos crear.
 
