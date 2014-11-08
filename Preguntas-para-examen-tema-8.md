@@ -87,3 +87,11 @@ e) domain logons: con esta opción habilitamos el soporte para que actúe como c
 **28.¿En qué equipo se integran por defecto los equipos Linux?**
 
 **29.¿Se pueden acceder desde un equipo Linux a un Windows directamente?**
+
+30.¿Son iguales los usuarios Linux y los usuarios Samba?
+
+31.¿De qué forma se gestionaran usuarios UNIX?¿Y los usuarios Samba?
+
+32.¿Puede existir un usuario Samba si no existe su usuario equivalente en UNIX?
+
+33.¿Con qué herramienta se administran gráficamente los usuarios y recursos Samba?
