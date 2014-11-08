@@ -57,3 +57,27 @@ c) security: permite configurar Samba como un servidor de autenticación para lo
 d) preferred master: con esta opción activamos que Samba será el controlador del dominio Maestro preferido en la red.
 
 e) domain logons: con esta opción habilitamos el soporte para que actúe como controlador de dominio, y se puedan validar clientes Windows.
+
+**15.¿Como se reinician los servicios Samba?**
+
+**16.¿Qué entrada del fichero smb.con se utiliza para habilitar el inicio de sesión de usuarios en el controlador de dominio?**
+
+**17.¿Qué comando se utiliza para listar los usuarios de Samba en un equipo?**
+
+**18.¿Cuántas contraseñas tiene root si es usuario Linux, administra SWAT y es usuario Samba?**
+
+**19.¿De qué forma se asigna una contraseña Samba a un usuario?**
+
+**20.¿Qué formas conoces de agregar usuarios Samba al sistema?**
+
+**21.¿Cuántas formas conoces de administrar recursos compartidos con Samba?**
+
+**22.¿Qué parámetros hay que indicar para que cualquier usuario de la red pueda acceder a un recurso Samba y pueda escribir en él?**
+
+23.¿Es correcto el comando "$ sudo smbclient //192.168.1.0./word?
+
+24.¿Qué comando se utiliza para saber qué equipos hay en la red en entorno comando?
+
+25.¿Con qué comando podemos conocer los recursos compartidos de un equipo en la red?
+
+26.¿
