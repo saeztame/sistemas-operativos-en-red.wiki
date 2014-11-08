@@ -74,10 +74,16 @@ e) domain logons: con esta opción habilitamos el soporte para que actúe como c
 
 **22.¿Qué parámetros hay que indicar para que cualquier usuario de la red pueda acceder a un recurso Samba y pueda escribir en él?**
 
-23.¿Es correcto el comando "$ sudo smbclient //192.168.1.0./word?
+**23.¿Es correcto el comando "$ sudo smbclient //192.168.1.0./word?**
 
-24.¿Qué comando se utiliza para saber qué equipos hay en la red en entorno comando?
+**24.¿Qué comando se utiliza para saber qué equipos hay en la red en entorno comando?**
 
-25.¿Con qué comando podemos conocer los recursos compartidos de un equipo en la red?
+**25.¿Con qué comando podemos conocer los recursos compartidos de un equipo en la red?**
 
-26.¿
+**26.¿De qué forma indicamos que cualquier usuario de la red tiene acceso a un recurso compartido en Linux?**
+
+**27.¿Con qué nombre verán los usuarios de la red un recurso compartido en Linux?**
+
+**28.¿En qué equipo se integran por defecto los equipos Linux?**
+
+**29.¿Se pueden acceder desde un equipo Linux a un Windows directamente?**
