@@ -1,8 +1,22 @@
 **1.Indica al menos dos desventajas de la utilización de equipos en una red con o sin servidor.**
 
+Desventajas con servidor:
+ 
+-  Una de las desventajas de la utilizacion de equipos en una red con servidor es que cuando el servidor se cae, a todos los equipos conectados a este servidor les afecta.
+- Si se excediera el limite de pc's conectados podría saturarse.
+
+Desventaja sin servidor: 
+
+- Sin servidor cada usuario tiene poder de realizar cualquier operación sin control ninguno.
+- No se disponen de mecanismos adecuados de autentificación de usuarios y de acceso a los recursos de la empresa.
+
 **2.¿Puede utilizarse cualquier versión de Linux Ubuntu como servidor red?**
 
+No, solo se pueden utilizar con versión Server
+
 **3.¿Podemos instalar Linux Server y Desktop Server en cualquier tipo de hardware? Indica los requerimientos mínimos de instalación para estos dos SO comparándolas entre sí.**
+
+
 
 **4.¿Qué sistema de archivos utilizaremos normalmente para instalar equipos en entorno Linux?**
 
