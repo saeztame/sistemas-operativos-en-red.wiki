@@ -6,4 +6,4 @@ Vocabulario:
 - Instalar owncloud
 - Instalar Noip
 - owncloud cliente
-- Shutdown
+- Swap o (zona de intercambio)
