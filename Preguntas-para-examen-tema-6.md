@@ -20,13 +20,30 @@ No, solo se pueden utilizar con versión Server
 
 **4.¿Qué sistema de archivos utilizaremos normalmente para instalar equipos en entorno Linux?**
 
+Posiblemente alguno de ext3 y actualmente ext4.
+
 **5.Si utilizamos el sistema de archivos ext4 en servidores Linux, ¿qué ventajas y desventajas encontraremos respecto del sistema de archivos ext3?**
+
+Ventajas de ext4: 
+
+- poder trabajar con ficheros de hasta 16TB
+- Los journals(proporciona mas velocidad a los cabezales de los discos duros) en ext4 que dará mayor rendimiento que ext3.
 
 **6.¿De que tipo son las particiones que pueden gestionar los SO de la familia Linux?**
 
+- Primarias
+- Lógicas
+
 **7.¿Qué sistemas de archivos puede gestionar Linux en sus particiones?**
 
+- NTFS
+- FAT
+- FAT 32
+- Ext3, Ext4
+
+
 **8.¿Puedo instalar un So Linux en una partición que no está activa?**
+
 
 **9.¿Se pueden redimensionar particiones durante el proceso de instalación en Linux Server? indica en que versión/es.**
 
@@ -34,6 +51,7 @@ No, solo se pueden utilizar con versión Server
 
 **11.¿Es obligatorio la partición swap para instalar Linux Server?**
 
+- La particion swap es obligatoria, la utiliza el sistema operativo, es el espacio de intercambio una zona del disco que se usa para guardar las imágenes de los procesos que no han podido ser grabado en memoria física. A este espacio se le suele llamar swap, del inglés "intercambiar".
 **12.Indica para qué se instalan los siguientes servicios durante la instalación de Linux server: DNS, Samba, SSH y Print Server.**
 
 **13.¿Qué ocurre si durante el proceso de instalación de Linux Server instalamos un servicio que posteriormente no vamos a utilizar?**
