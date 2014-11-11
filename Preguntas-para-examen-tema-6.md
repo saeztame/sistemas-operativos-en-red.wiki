@@ -16,6 +16,23 @@ No, solo se pueden utilizar con versión Server
 
 **3.¿Podemos instalar Linux Server y Desktop Server en cualquier tipo de hardware? Indica los requerimientos mínimos de instalación para estos dos SO comparándolas entre sí.**
 
+Requisitos
+Los requisitos para una versión server linux son mínimos debido a que no utiliza el entorno gráfico, pero para que actúe como servidor dependiendo del tráfico que tengamos puede requerir más.
+
+- Mínimo (Consola)
+
+256 MB de memoria
+2 Gb de espacio en HDD (Incluido swap)
+AMD o Intel Procesador de 64-32bits
+Incluido AMD Optaron y Intel EM64T Xeon, para versiones de 64.
+
+- Mínimo (Gráfico)
+
+512 MB de memoria
+4 Gb de espacio en HDD (Incluido swap)
+AMD o Intel Procesador de 64-32bits
+Tarjeta Gráfica VGA, monitor con resolucián de 800x600
+
 
 
 **4.¿Qué sistema de archivos utilizaremos normalmente para instalar equipos en entorno Linux?**
