@@ -100,13 +100,17 @@ Si, se podrían instalar todos los que: en el comando "taksel" te abre la opció
 
 **15.¿Puede iniciar sesión el usuario root directamente en el sistema?**
 
+No, hay que activarlo con el comando : "sudo su" al entrar en la terminal.
+
 **16.Qué ocurre si durante la instalación de un paquete no ponemos el comando sudo?**
 
 **17.¿Qué ficheros es necesario retocar para cambiar el nombre al equipo?**
 
+comando: "sudo /etc/hostname" 
+
 **18.¿Qué fichero es el que contiene la configuración de IP del equipo?**
 
-**"sudo etc/network/interfaces"**
+- "sudo etc/network/interfaces"
 
 **19.¿Qué dos valores son obligatorios para configurar la IP de un equipo en modo consola?**
 
