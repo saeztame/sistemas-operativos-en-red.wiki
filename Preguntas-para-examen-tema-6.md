@@ -73,9 +73,28 @@ Si, en la 12.04 y 14.04
 **11.¿Es obligatorio la partición swap para instalar Linux Server?**
 
 - La particion swap es obligatoria, la utiliza el sistema operativo, es el espacio de intercambio una zona del disco que se usa para guardar las imágenes de los procesos que no han podido ser grabado en memoria física. A este espacio se le suele llamar swap, del inglés "intercambiar".
+
 **12.Indica para qué se instalan los siguientes servicios durante la instalación de Linux server: DNS, Samba, SSH y Print Server.**
 
+Los paquetes de los servicios que se pueden instalar son:
+
+- DNS server: instala BIND para gestionar nombres de dominio.
+
+- LAMP server: Apache, MySQL y PHP en un mismo conjunto de paquetes.
+
+- Mail server: paquetes generales de Postfix usados para ofrecer servicios de correo electrónico.
+
+- OpenSHH server: paquetes necesarios para instalar un servidor SSH.
+
+- PostgreSQL database: selecciona paquetes de cliente y servidor de la base de datos de PostgreSQL.
+
+- Print server: instala los paquetes necesarios para un servidor de impresión.
+
+- Samba file server: instala los paquetes necesarios para un servidor de archivos Samba, especialmente útil si tenemos pensado montar el servidor en redes donde sistemas Windows y Linux conviven.
+
 **13.¿Qué ocurre si durante el proceso de instalación de Linux Server instalamos un servicio que posteriormente no vamos a utilizar?**
+
+Tienes la opción de posteriormente eliminarlo o dejarlo ahí y no utilizarlo.
 
 **14.¿Se pueden instalar posteriormente en Linux Server los servicios no instalados durante el proceso de instalación?**
 
