@@ -66,11 +66,15 @@ comando: "sudo /etc/init.d/samba restart o stop"
 
 **17.¿Qué comando se utiliza para listar los usuarios de Samba en un equipo?**
 
-comando: " cat /etc/passwd "
+comando:  " sudo pdbedit -L " //" cat /etc/passwd "
 
 **18.¿Cuántas contraseñas tiene root si es usuario Linux, administra SWAT y es usuario Samba?**
 
+
+
 **19.¿De qué forma se asigna una contraseña Samba a un usuario?**
+
+- "sudo passwd" ..
 
 **20.¿Qué formas conoces de agregar usuarios Samba al sistema?**
 
@@ -78,11 +82,16 @@ comando : " sudo adduser & addgroup "
 
 **21.¿Cuántas formas conoces de administrar recursos compartidos con Samba?**
 
+
+
 **22.¿Qué parámetros hay que indicar para que cualquier usuario de la red pueda acceder a un recurso Samba y pueda escribir en él?**
 
 comando: "chmod 777"
 
 **23.¿Es correcto el comando "$ sudo smbclient //192.168.1.0./word?**
+
+SI, esta bien.
+
 
 **24.¿Qué comando se utiliza para saber qué equipos hay en la red en entorno comando?**
 
