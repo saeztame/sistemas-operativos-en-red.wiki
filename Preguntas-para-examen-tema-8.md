@@ -105,10 +105,12 @@ SI, esta bien.
 
 **29.¿Se pueden acceder desde un equipo Linux a un Windows directamente?**
 
-30.¿Son iguales los usuarios Linux y los usuarios Samba?
+**30.¿Son iguales los usuarios Linux y los usuarios Samba?**
 
-31.¿De qué forma se gestionaran usuarios UNIX?¿Y los usuarios Samba?
+**31.¿De qué forma se gestionaran usuarios UNIX?¿Y los usuarios Samba?**
 
-32.¿Puede existir un usuario Samba si no existe su usuario equivalente en UNIX?
+**32.¿Puede existir un usuario Samba si no existe su usuario equivalente en UNIX?**
 
-33.¿Con qué herramienta se administran gráficamente los usuarios y recursos Samba?
+**33.¿Con qué herramienta se administran gráficamente los usuarios y recursos Samba?**
+
+- Gadmin Samba
