@@ -68,3 +68,11 @@ Editaremos el fichero:
 - iface eth0 inet dhcp: la dirección de red será asignada por un servidor DHCP.
 
 ![](http://i.gyazo.com/aab8a3b18bad41d222fbf8b9d997ae5b.png)
+
+**4. Actualización del servidor**
+
+**4.1 Configuración de los repositorios en Ubuntu Server**
+
+Un repositorio es un conjunto de paquetes software organizados en un directorio especial con estructura arborescente. Por lo general, los repositorios contienen paquetes binarios o fuentes en modo bien organizado, con una estructura bien definida y constantemente actualizados. Los paquetes contenidos en un repositorio se indexan en estos archivos:
+
+- " packages.gz y sources.gz "
