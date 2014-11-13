@@ -106,10 +106,11 @@ $ "sudo smbclient -L \\ubuntuserver"
 
 **27.¿Con qué nombre verán los usuarios de la red un recurso compartido en Linux?**
 
-**28.¿En qué equipo se integran por defecto los equipos Linux?**
+El que tu le pongas cuando lo añades en el smb.conf "[carpeta1]"**28.¿En qué equipo se integran por defecto los equipos Linux?**
 
 **29.¿Se pueden acceder desde un equipo Linux a un Windows directamente?**
 
+Pienso que si, siempre que tengamos instalado el Samba, con la opción conectarse a un servidor desde el explorador de archivos.
 **30.¿Son iguales los usuarios Linux y los usuarios Samba?**
 
 No, porque Linux es un SO por así dicho, y Samba un programa administrativo de Linux.
