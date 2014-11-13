@@ -114,6 +114,8 @@ comando: "sudo /etc/hostname"
 
 **19.¿Qué dos valores son obligatorios para configurar la IP de un equipo en modo consola?**
 
+LA IP y la mascara de subred
+
 **20.¿Es obligatorio poner gateway en la configuración del fichero interfaces?**
 
 Su propósito es traducir la información del protocolo utilizado en una red inicial al protocolo usado en la red de destino.
@@ -124,4 +126,7 @@ Su propósito es traducir la información del protocolo utilizado en una red ini
 
 **22.¿Qué fichero es el que contiene la configuración de acceso a la red a través de proxy para los instaladores Linux?**
 
+- fichero: /etc/apt/apt.conf
+
 **23.¿Qué aplicación hay que instalar para poder gestionar las actualizaciones automáticas?**
+
