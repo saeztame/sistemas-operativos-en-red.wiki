@@ -76,3 +76,18 @@ Editaremos el fichero:
 Un repositorio es un conjunto de paquetes software organizados en un directorio especial con estructura arborescente. Por lo general, los repositorios contienen paquetes binarios o fuentes en modo bien organizado, con una estructura bien definida y constantemente actualizados. Los paquetes contenidos en un repositorio se indexan en estos archivos:
 
 - " packages.gz y sources.gz "
+
+Para comprobar los repositorios para posteriormente actualizarlos:
+
+- Editar el archivo /etc/apt/sources.list
+
+En la terminal pondríamos: sudo nano /etc/apt/sources.list
+
+y podríamos modificarlo a mano.
+
+4.1 Actualización de software
+
+Comando: "sudo apt-get update" y posteriormente "sudo apt-get upgrade"
+
+
+
