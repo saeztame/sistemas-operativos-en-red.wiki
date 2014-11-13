@@ -102,6 +102,8 @@ $ "sudo nmap -sP 192.168.1.1-255"
 
 **26.¿De qué forma indicamos que cualquier usuario de la red tiene acceso a un recurso compartido en Linux?**
 
+$ "sudo smbclient -L \\ubuntuserver"
+
 **27.¿Con qué nombre verán los usuarios de la red un recurso compartido en Linux?**
 
 **28.¿En qué equipo se integran por defecto los equipos Linux?**
