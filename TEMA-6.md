@@ -88,6 +88,8 @@ y podríamos modificarlo a mano.
 4.1 Actualización de software
 
 Comando: "sudo apt-get update" y posteriormente "sudo apt-get upgrade"
+ 
+- Actualizar la versión completa del SO.
 
-
+· "sudo apt-get dist-upgrade"
 
