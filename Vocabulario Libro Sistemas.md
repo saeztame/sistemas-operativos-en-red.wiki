@@ -7,3 +7,5 @@ Vocabulario:
 - Instalar Noip
 - owncloud cliente
 - Swap o (zona de intercambio)
+- pydio
+- Samba
