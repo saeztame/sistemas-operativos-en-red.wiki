@@ -93,3 +93,9 @@ Comando: "sudo apt-get update" y posteriormente "sudo apt-get upgrade"
 
 · "sudo apt-get dist-upgrade"
 
+4.3 Programar la corporación y actualizaciones de software
+
+Comando: "sudo apt-get install unattended-upgrades"
+
+para comprobar que esta instalado correctamente: "sudo dpkg -l"
+
