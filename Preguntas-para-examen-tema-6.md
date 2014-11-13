@@ -116,7 +116,11 @@ comando: "sudo /etc/hostname"
 
 **20.¿Es obligatorio poner gateway en la configuración del fichero interfaces?**
 
+Su propósito es traducir la información del protocolo utilizado en una red inicial al protocolo usado en la red de destino.
+
 **21.¿Qué fichero es el que contiene la información referente a los repositorios y en qué ruta se encuentra?**
+
+"sudo /etc/apt/sources.list."
 
 **22.¿Qué fichero es el que contiene la configuración de acceso a la red a través de proxy para los instaladores Linux?**
 
