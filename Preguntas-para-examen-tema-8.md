@@ -97,6 +97,9 @@ SI, esta bien.
 
 **25.¿Con qué comando podemos conocer los recursos compartidos de un equipo en la red?**
 
+$ "sudo nmap -sP 192.168.1.1-255"
+  "sudo nmap -sP -PI -PT 192.168.1.0/"
+
 **26.¿De qué forma indicamos que cualquier usuario de la red tiene acceso a un recurso compartido en Linux?**
 
 **27.¿Con qué nombre verán los usuarios de la red un recurso compartido en Linux?**
@@ -106,6 +109,8 @@ SI, esta bien.
 **29.¿Se pueden acceder desde un equipo Linux a un Windows directamente?**
 
 **30.¿Son iguales los usuarios Linux y los usuarios Samba?**
+
+No, porque Linux es un SO por así dicho, y Samba un programa administrativo de Linux.
 
 **31.¿De qué forma se gestionaran usuarios UNIX?¿Y los usuarios Samba?**
 
