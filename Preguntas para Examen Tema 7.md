@@ -31,6 +31,7 @@ Podríamos decir que los dos nos servirían para lo mismo, pero no son el mismo.
  sudo netstat -lp -inet 
 
 **9.¿ Qué paquetes son estrictamente necesarios para instalar la compartición de archivos y compatibilidad con Windows?**
+- Paquetes Samba
 
 **10.¿ Es necesario reiniciar equipo tras instalar Samba?**
 
