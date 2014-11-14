@@ -101,6 +101,7 @@ Tienes la opción de posteriormente eliminarlo o dejarlo ahí y no utilizarlo.
 **14.¿Se pueden instalar posteriormente en Linux Server los servicios no instalados durante el proceso de instalación?**
 
 Si, se podrían instalar todos los que: en el comando "taksel" te abre la opción para instalar o eliminar programas.
+- Mediante la terminal
 
 **15.¿Puede iniciar sesión el usuario root directamente en el sistema?**
 
