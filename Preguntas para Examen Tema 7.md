@@ -47,7 +47,8 @@ No tendrás todas las mismas herramientas.
 
 **13. ¿ Cuál es el protocolo que se utiliza para iniciar sesión en forma remota en un equipo Linux Server?**
 
-Telnet, que sirve para simular la terminal remota.
+- Telnet, que sirve para simular la terminal remota.
+- Y el servidor SSH (puTTy)
 
 **14.¿ Qué herramienta se utiliza habitualmente para iniciar sesión en forma remota en Linux Server?**
 
