@@ -76,9 +76,10 @@ e incluso: sudo change *(para dias, meses , años)
 
 **20.¿ Puede un grupo contener otros grupos?**
 
-NO
-
+SI, normalmente no se hace pero se puede.
 
 **21.¿ Puede tener un usuario dos entradas en el fichero etc/passwd?**
+
+NO
 
 https://es.scribd.com/doc/47324061/Ejercicios-1-a-22
