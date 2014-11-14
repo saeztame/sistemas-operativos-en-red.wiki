@@ -60,7 +60,7 @@ Si,pero telnet utiliza el puerto 23 y SSH el puerto 22.
 
 **16.¿ Si iniciamos sesion con un usuario estándar de forma remota en Linux Server, ¿podremos instalar software en Linux Server?**
 
-No, solo el administrador podrá cuando se encuentra de formafísica en el equipo
+No, por falta de privilegios
 
 **17. Si eliminamos un grupo, ¿que ocurre con los usuarios que pertenecen al mismo?**
 
