@@ -14,6 +14,7 @@ Desventaja sin servidor:
 **2.¿Puede utilizarse cualquier versión de Linux Ubuntu como servidor red?**
 
 No, solo se pueden utilizar con versión Server
+- podríamos instalar en un desktop la parte de servidor.
 
 **3.¿Podemos instalar Linux Server y Desktop Server en cualquier tipo de hardware? Indica los requerimientos mínimos de instalación para estos dos SO comparándolas entre sí.**
 
@@ -47,6 +48,8 @@ Ventajas de ext4:
 - poder trabajar con ficheros de hasta 16TB
 - Los journals(proporciona mas velocidad a los cabezales de los discos duros) en ext4 que dará mayor rendimiento que ext3.
 
+
+https://camo.githubusercontent.com/00356fa6892b262b4d02a91490e068f3f1620801/68747470733a2f2f73332d65752d776573742d312e616d617a6f6e6177732e636f6d2f74616d652f657874342e504e47
 **6.¿De que tipo son las particiones que pueden gestionar los SO de la familia Linux?**
 
 - Primarias
