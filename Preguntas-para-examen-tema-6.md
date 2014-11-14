@@ -2,8 +2,9 @@
 
 Desventajas con servidor:
  
--  Una de las desventajas de la utilizacion de equipos en una red con servidor es que cuando el servidor se cae, a todos los equipos conectados a este servidor les afecta.
+-  Una de las desventajas de la utilización de equipos en una red con servidor es que cuando el servidor se cae, a todos los equipos conectados a este servidor les afecta.
 - Si se excediera el limite de pc's conectados podría saturarse.
+- Es máas difícil gestionar grupos/usuarios.
 
 Desventaja sin servidor: 
 
@@ -129,4 +130,3 @@ Su propósito es traducir la información del protocolo utilizado en una red ini
 - fichero: /etc/apt/apt.conf
 
 **23.¿Qué aplicación hay que instalar para poder gestionar las actualizaciones automáticas?**
-
