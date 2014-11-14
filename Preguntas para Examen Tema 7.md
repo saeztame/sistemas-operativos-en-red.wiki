@@ -52,7 +52,7 @@ No tendrás todas las mismas herramientas.
 
 **14.¿ Qué herramienta se utiliza habitualmente para iniciar sesión en forma remota en Linux Server?**
 
-- VMware Player.
+- Servidor SSH o puTTy.
 
 **15.¿ Es lo mismo iniciar sesión con Telnet que con SSH?**
 
