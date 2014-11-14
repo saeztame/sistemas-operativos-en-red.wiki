@@ -65,7 +65,7 @@ Ventajas de ext4:
 
 **8.¿Puedo instalar un So Linux en una partición que no está activa?**
 
-No, porque si la partición no está activa, el SO no la reconocerá y no se podrá instalar nada.
+Si, pero habría que activarla si o si, para que funcionara o la leyera.
 
 
 **9.¿Se pueden redimensionar particiones durante el proceso de instalación en Linux Server? indica en que versión/es.**
