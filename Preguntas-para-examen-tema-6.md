@@ -119,7 +119,7 @@ comando: "sudo /etc/hostname"
 
 **19.¿Qué dos valores son obligatorios para configurar la IP de un equipo en modo consola?**
 
-LA IP y la mascara de subred
+LA IP y la mascara de subred (address y nestmak)
 
 **20.¿Es obligatorio poner gateway en la configuración del fichero interfaces?**
 
