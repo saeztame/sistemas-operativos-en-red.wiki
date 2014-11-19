@@ -16,3 +16,5 @@ password: contraseña de la cuenta
 
 Address: IP del pc utilizado.
 Network:
+
+howtoforge.com/samba-server-ubuntu-14.04-lts  
