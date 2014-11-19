@@ -8,4 +8,4 @@ Vocabulario:
 - owncloud cliente
 - Swap o (zona de intercambio)
 - pydio
-- Samba
+- Sambahttp://drupalalsur.org/apuntes/como-instalar-un-servidor-lamp-en-ubuntu-1404
