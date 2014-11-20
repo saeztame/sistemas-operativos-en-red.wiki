@@ -1,5 +1,7 @@
 #COMANDOS#
 
+**ver usuarios samba**: sudo pdbedit -l/ - lv
+
 **WHO**: Lista quienes están conectado al servidor, con nombre de usuario, tiempo de conexión y el computador remoto desde donde se conecta.|| Sintaxis: who / w.
 
 **WHOAMI** :  Escribe su nombre de usuario en pantalla.|| Sintaxis: whoami. X
