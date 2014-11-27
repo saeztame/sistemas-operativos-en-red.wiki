@@ -49,8 +49,11 @@ Aqui tenemos algunas de las opciones más significativas de la compartición de 
 - Security Options:
 
 · read only. Compartir la carpeta como lectura (yes) o lectura escritura (no).
+
 · guest ok. Permitir el acceso de invitados (yes) o solamente usuarios válidos (no).
+
 · hosts allow. Nombres de equipos desde los que se ha validado a un usuario para que pueda acceder a la carpeta.
+
 · hosts deny. Afecta a los que no pueden acceder a la carpeta.
 
 - browse Options. 
