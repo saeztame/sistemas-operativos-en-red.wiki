@@ -70,6 +70,10 @@ Eliminamos la sección que referencia la carpeta compartida.
 si por ejemplo se llama datos: borramos la sección entera de [datos]
 
 
+**2.6 Acceder a recursos compartidos desde equipos Windows o Linux.**
+
+**2.7 Mapeo de recursos compartidos desde equipos Windows o linux.**
+
 
 
 
