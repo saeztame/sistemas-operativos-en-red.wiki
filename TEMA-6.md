@@ -85,7 +85,7 @@ En la terminal pondríamos: sudo nano /etc/apt/sources.list
 
 y podríamos modificarlo a mano.
 
-4.1 Actualización de software
+**4.1 Actualización de software**
 
 Comando: "sudo apt-get update" y posteriormente "sudo apt-get upgrade"
  
@@ -93,7 +93,7 @@ Comando: "sudo apt-get update" y posteriormente "sudo apt-get upgrade"
 
 · "sudo apt-get dist-upgrade"
 
-4.3 Programar la corporación y actualizaciones de software
+**4.3 Programar la corporación y actualizaciones de software**
 
 Comando: "sudo apt-get install unattended-upgrades"
 
