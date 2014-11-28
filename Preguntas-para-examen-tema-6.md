@@ -134,3 +134,5 @@ Su propósito es traducir la información del protocolo utilizado en una red ini
 - fichero: /etc/apt/apt.conf
 
 **23.¿Qué aplicación hay que instalar para poder gestionar las actualizaciones automáticas?**
+
+- Ubuntu After install
