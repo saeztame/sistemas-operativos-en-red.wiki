@@ -95,6 +95,8 @@ SI, esta bien.
 
 **24.¿Qué comando se utiliza para saber qué equipos hay en la red en entorno comando?**
 
+sudo /etc/netstat
+
 **25.¿Con qué comando podemos conocer los recursos compartidos de un equipo en la red?**
 
 $ "sudo nmap -sP 192.168.1.1-255"
@@ -118,6 +120,10 @@ No, porque Linux es un SO por así dicho, y Samba un programa administrativo de 
 **31.¿De qué forma se gestionaran usuarios UNIX?¿Y los usuarios Samba?**
 
 **32.¿Puede existir un usuario Samba si no existe su usuario equivalente en UNIX?**
+
+- Teniendo en cuenta si hay contraseña en el usuario, tiene que estar en UNIX previamente.
+
+El unico motivo que no haría falta es que la carpeta no tenga contraseña ni nada y podremos entrar hasta desde Windows.
 
 **33.¿Con qué herramienta se administran gráficamente los usuarios y recursos Samba?**
 
