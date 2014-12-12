@@ -1,10 +1,12 @@
-AND : Y (ejemplo: "Eres moreno Y(and) ella rubia)
+**AND :** Y (ejemplo: "Eres moreno Y(and) ella rubia)
 
-OR : O (ejemplo: "Eres moreno o rubio")
+**OR :** O (ejemplo: "Eres moreno o rubio")
 
 == : Es igual que (ejemplo: "3 == 3", Resultado: True)
 
-!= : Es distinto de... (ejemplo: "3 != 4")
+**!= :** Es distinto de... (ejemplo: "3 != 4")
+
+**\n =** Para poder escribir dos diferentes oraciones en la misma frase, y que apartir de \n (lo siguiente aparecera en una linea abajo)
 
 
 ```
