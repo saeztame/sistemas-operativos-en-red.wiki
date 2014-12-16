@@ -22,4 +22,5 @@ print("Mi nombre es "+Nombre+ " y tengo " +edad2+ " años")
 FUNCIONES CON NUMEROS
 
 **STR**: para cadenas
+
 **INT**: para números
