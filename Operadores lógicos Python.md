@@ -30,4 +30,4 @@ FUNCIONES CON NUMEROS
 
 Funciona de Escritura:
 
-Depuse del archivo que quieras abrir, colocas una , 'W' y ya podrás escribir en ese archivo.
+**'W'** Después del archivo que quieras abrir, colocas una , 'W' y ya podrás escribir en ese archivo.
