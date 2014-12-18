@@ -32,6 +32,6 @@ Funciona de Escritura:
 
 **'W'** Después del archivo que quieras abrir, colocas una , 'W' y ya podrás escribir en ese archivo.
 
-**R** Para poder leer pero no podremos escribir el archivo.
+**'R'** Para poder leer pero no podremos escribir el archivo.
 
-**A** Para añadir "usuarios"
+**'A'** Para añadir "usuarios"
