@@ -14,6 +14,7 @@
 
 edad = 34
 edad2 = "34"
+
 Nombre = "Alejandro Saez"
 Apellido = "Perez"
 print("Mi nombre es "+Nombre+ " y tengo " +edad2+ " años")
@@ -26,3 +27,7 @@ FUNCIONES CON NUMEROS
 **STR**: para cadenas
 
 **INT**: para números
+
+Funciona de Escritura:
+
+Depuse del archivo que quieras abrir, colocas una , 'W' y ya podrás escribir en ese archivo.
