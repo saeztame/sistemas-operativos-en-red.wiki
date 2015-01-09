@@ -40,3 +40,11 @@
 ![](http://i.gyazo.com/74533459756923a2eaaa9a6e0aa03f29.png)
 
 **Windows Server 2008 acceso remoto Windows 7 real**
+
+1. Configurar Redes (en el cliente y en el servidor)
+
+2. Crear usuario para acceso remoto
+
+3. Permitir al usuario el acceso remoto
+
+4. Habilitar las conexiones de acceso en el equipo destino.
