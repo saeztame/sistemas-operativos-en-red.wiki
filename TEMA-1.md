@@ -101,7 +101,9 @@
 
          - lógicas 
 
-**         - extendidas**
+         - extendidas
+
+
 **9¿Puedo instalar un SO en una partición que no está activa?**
 
          - Se puede instalar pero no podrás utilizarla.
