@@ -5,7 +5,7 @@
 
 
 
-1.	Indica al menos dos ventajas de la utilización de equipos en una red con o sin servidor
+**1.	Indica al menos dos ventajas de la utilización de equipos en una red con o sin servidor**
 
            Con servidor: - centralizar la gestión de los usuarios y las contraseñas y la centralización de datos.
 
@@ -17,7 +17,7 @@
 
 	  Sin servidor:	· El precio
 
-2.	¿Cuantos servicios necesita un SO como mínimo para ser servidor?
+**2.	¿Cuantos servicios necesita un SO como mínimo para ser servidor?**
 
         - Apache
 
@@ -25,7 +25,7 @@
 
         - Servidor web
 
-3.	 Indica al menos dos SO en entorno cliente y dos en entorno servidor.
+**3.	 Indica al menos dos SO en entorno cliente y dos en entorno servidor.**
 
          Sistema en entorno cliente:
 
@@ -39,7 +39,7 @@
 
                             - Ubuntu server
 
-4.	¿Cuántos equipos puedo integrar en una red local con o sin servidor?
+**4.	¿Cuántos equipos puedo integrar en una red local con o sin servidor?**
 
        **– Clase A -**
 
@@ -65,15 +65,15 @@
 
    Numero de Direcciones Locales 256
 
-5.	¿Se puede instalar Windows 2008 R2 Server en cualquier tipo hardware?
+**5.	¿Se puede instalar Windows 2008 R2 Server en cualquier tipo hardware?**
 
-        En este:  []!(http://i.gyazo.com/2f1393d2291709458f6be376591f7132.png)
+        En este:  ![](http://i.gyazo.com/2f1393d2291709458f6be376591f7132.png).
 
-6.	¿Qué sistema  de archivos utilizamos normalmente para instalar equipos en entorno Windows Server?
+**6.	¿Qué sistema  de archivos utilizamos normalmente para instalar equipos en entorno Windows Server?**
 
         - principalmente usaremos NTFS
 
-7.	Si utilizamos el sistema de archivos FAT en servidores Windows, ¿Qué ventajas y desventajas encontraremos respecto el sistema de archivos NTFS?
+**7.	Si utilizamos el sistema de archivos FAT en servidores Windows, ¿Qué ventajas y desventajas encontraremos respecto el sistema de archivos NTFS?**
 
           **Ventajas FAT**:
 
