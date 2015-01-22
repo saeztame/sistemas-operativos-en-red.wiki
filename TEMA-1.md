@@ -67,6 +67,8 @@
 
 5.	¿Se puede instalar Windows 2008 R2 Server en cualquier tipo hardware?
 
+        En este:  ![](http://i.gyazo.com/2f1393d2291709458f6be376591f7132.png)
+
 6.	¿Qué sistema  de archivos utilizamos normalmente para instalar equipos en entorno Windows Server?
 
         - principalmente usaremos NTFS
