@@ -73,9 +73,31 @@
 
 7.	Si utilizamos el sistema de archivos FAT en servidores Windows, ¿Qué ventajas y desventajas encontraremos respecto el sistema de archivos NTFS?
 
+          **Ventajas FAT**:
+
+     – Utiliza menos espacio en disco
+
+     – Utiliza menos espacio en memoria
+
+        **Desventajas FAT**:
+
+    – No permite archivos superiores a 4GB
+
+       **Ventajas NTFS**:
+
+    – Soporta archivos de mas de 4GB
+
+       **Desventajas NTFS**:
+
+    – Ocupa mayor de espacio en disco
+
+    – Ocupa mas espacio en memoria
+
 8.	¿De qué tipo son las particiones que pueden gestionar los SO de la familia Server de Windows?
 
 9.	¿Puedo instalar un SO en una partición que no está activa?
+
+         - Se puede instalar pero no podrás utilizarla.
 
 10.	¿Se pueden redimensionar particiones durante el proceso de instalación en Windows Server? Indica si es el caso, en qué versión se puede realizar esta operación?
 
