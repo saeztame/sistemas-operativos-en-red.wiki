@@ -23,6 +23,8 @@
 
         - MyQsl
 
+        - Servidor web
+
 3.	 Indica al menos dos SO en entorno cliente y dos en entorno servidor.
 
          Sistema en entorno cliente:
@@ -34,9 +36,13 @@
 
 4.	¿Cuántos equipos puedo integrar en una red local con o sin servidor?
 
+
+
 5.	¿Se puede instalar Windows 2008 R2 Server en cualquier tipo hardware?
 
 6.	¿Qué sistema  de archivos utilizamos normalmente para instalar equipos en entorno Windows Server?
+
+        - principalmente usaremos NTFS
 
 7.	Si utilizamos el sistema de archivos FAT en servidores Windows, ¿Qué ventajas y desventajas encontraremos respecto el sistema de archivos NTFS?
 
