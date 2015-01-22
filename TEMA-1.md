@@ -1,6 +1,6 @@
 #INDICE TEMA 1
 
- * [Preguntas tema 1 para examen] ( 
+ * [Preguntas tema 1 para examen] 
 
 
 
