@@ -23,7 +23,17 @@ centralización de datos.
 
 2.	¿Cuantos servicios necesita un SO como mínimo para ser servidor?
 
+        - Apache
+
+        - MyQsl
+
 3.	 Indica al menos dos SO en entorno cliente y dos en entorno servidor.
+
+         Sistema en entorno cliente:
+
+                            - Windows 7
+
+                            - Windows xp
 
 
 4.	¿Cuántos equipos puedo integrar en una red local con o sin servidor?
