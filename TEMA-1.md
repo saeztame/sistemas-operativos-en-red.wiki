@@ -7,7 +7,9 @@
 
 1.	Indica al menos dos ventajas de la utilización de equipos en una red con o sin servidor
 
-Con servidor:	·  centralizar la gestión de los usuarios y las contraseñas y centralización de datos. 
+                       Con servidor:	·  centralizar la gestión de los usuarios y las contraseñas y 
+
+centralización de datos. 
 
 (desde otro ordenador / sitio)
 
