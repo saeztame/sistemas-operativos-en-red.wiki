@@ -33,10 +33,37 @@
 
                             - Windows xp
 
+        Sistema en entorno servidor:
+
+                            - Windows server 2003/2008
+
+                            - Ubuntu server
 
 4.	¿Cuántos equipos puedo integrar en una red local con o sin servidor?
 
+       **– Clase A -**
 
+     Tamaño de la direccion de red (en octetos) 1
+
+     Primer Numero 0-127
+
+     Numero de Direcciones Locales 16.777.216
+
+      **– Clase B -**
+
+    Tamaño de la direccion de red (en octetos) 2
+
+    Primer Numero 128-191
+
+    Numero de Direcciones Locales 65.536
+
+    **– Clase C -**
+
+   Tamaño de la direccion de red (en octetos) 3
+
+   Primer Numero 192-223
+
+   Numero de Direcciones Locales 256
 
 5.	¿Se puede instalar Windows 2008 R2 Server en cualquier tipo hardware?
 
