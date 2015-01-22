@@ -118,26 +118,26 @@
 
         En primer lugar, al intalar cualquier S.O de Windows SERVER, hace las funciones de cliente; Si el usuario quiere que su S.O sea un servidor, deberá intalarle las actualizaciones adicionales que acompañan al S.O. 
  
--Servidor web
+  -Servidor web
 
--Servidor de aplicaciones 
+  -Servidor de aplicaciones 
 
--Servidor de impresoras 
+  -Servidor de impresoras 
 
--Servicio de nombres de dominio del directorio activo
+  -Servicio de nombres de dominio del directorio activo
 
--Servidor DHCP
+  -Servidor DHCP
 
--Servidor DNS
+  -Servidor DNS
 
--Servidor de FAX
-
--Servidor de accesos y poíticas de red.
+  -Servidor de FAX
+ 
+  -Servidor de accesos y poíticas de red.
 
 Estas son las funciones que se añaden manualmente después de la intalacion. 
  
 
-13.	¿Puedo decidir, durante el proceso de instalación, las funciones que incorporará mi SO Windows Server? Indica esta respuesta para las dos versiones.
+**13.¿Puedo decidir, durante el proceso de instalación, las funciones que incorporará mi SO Windows Server? Indica esta respuesta para las dos versiones.**
  
        - Primero te lo instala muy justo de características, deberás hacerlo después.
 
