@@ -95,6 +95,11 @@
 
 8.	¿De qué tipo son las particiones que pueden gestionar los SO de la familia Server de Windows?
 
+         - primarias
+
+         - lógicas 
+
+         - extendidas
 9.	¿Puedo instalar un SO en una partición que no está activa?
 
          - Se puede instalar pero no podrás utilizarla.
@@ -103,7 +108,30 @@
 
 11.	¿Se puede instalar Windows 2008 R2 Server en particiones de tipo FAT32?
 
+       
+
 12.	Indica qué servicios o funciones están instalados en Windows 2008
+
+        En primer lugar, al intalar cualquier S.O de Windows SERVER, hace las funciones de cliente; Si el usuario quiere que su S.O sea un servidor, deberá intalarle las actualizaciones adicionales que acompañan al S.O. 
+ 
+-Servidor web
+
+-Servidor de aplicaciones 
+
+-Servidor de impresoras 
+
+-Servicio de nombres de dominio del directorio activo
+
+-Servidor DHCP
+
+-Servidor DNS
+
+-Servidor de FAX
+
+-Servidor de accesos y poíticas de red.
+
+Estas son las funciones que se añaden manualmente después de la intalacion. 
+ 
 
 13.	¿Puedo decidir, durante el proceso de instalación, las funciones que incorporará mi SO Windows Server? Indica esta respuesta para las dos versiones.
  
