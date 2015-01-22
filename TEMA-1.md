@@ -7,19 +7,15 @@
 
 1.	Indica al menos dos ventajas de la utilización de equipos en una red con o sin servidor
 
-                       Con servidor:	·  centralizar la gestión de los usuarios y las contraseñas y 
+           Con servidor: - centralizar la gestión de los usuarios y las contraseñas y la centralización de datos.
 
-centralización de datos. 
+                         - minimizar las credenciales dentro de la red.
 
-(desde otro ordenador / sitio)
+                         - facilidad de gestión de las copias de seguridad.
 
-			· minimizar las credenciales dentro de la red.
+                         - Gestionar el acceso remoto.           
 
-			· Facilidad de gestión de las copias de seguridad.
-
-			· Gestionar el acceso remoto.
-
-	Sin servidor:	· El precio
+	  Sin servidor:	· El precio
 
 2.	¿Cuantos servicios necesita un SO como mínimo para ser servidor?
 
