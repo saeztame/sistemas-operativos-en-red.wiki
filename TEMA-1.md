@@ -95,24 +95,24 @@
 
     – Ocupa mas espacio en memoria
 
-8.	¿De qué tipo son las particiones que pueden gestionar los SO de la familia Server de Windows?
+**8¿De qué tipo son las particiones que pueden gestionar los SO de la familia Server de Windows?**
 
          - primarias
 
          - lógicas 
 
-         - extendidas
-9.	¿Puedo instalar un SO en una partición que no está activa?
+**         - extendidas**
+**9¿Puedo instalar un SO en una partición que no está activa?**
 
          - Se puede instalar pero no podrás utilizarla.
 
-10.	¿Se pueden redimensionar particiones durante el proceso de instalación en Windows Server? Indica si es el caso, en qué versión se puede realizar esta operación?
+**10¿Se pueden redimensionar particiones durante el proceso de instalación en Windows Server? Indica si es el caso, en qué versión se puede realizar esta operación?**
 
-11.	¿Se puede instalar Windows 2008 R2 Server en particiones de tipo FAT32?
+**11¿Se puede instalar Windows 2008 R2 Server en particiones de tipo FAT32?**
 
        
 
-12.	Indica qué servicios o funciones están instalados en Windows 2008
+**12.Indica qué servicios o funciones están instalados en Windows 2008**
 
         En primer lugar, al intalar cualquier S.O de Windows SERVER, hace las funciones de cliente; Si el usuario quiere que su S.O sea un servidor, deberá intalarle las actualizaciones adicionales que acompañan al S.O. 
  
