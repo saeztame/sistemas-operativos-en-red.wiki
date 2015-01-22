@@ -106,7 +106,8 @@
 12.	Indica qué servicios o funciones están instalados en Windows 2008
 
 13.	¿Puedo decidir, durante el proceso de instalación, las funciones que incorporará mi SO Windows Server? Indica esta respuesta para las dos versiones.
-
+ 
+       - Primero te lo instala muy justo de características, deberás hacerlo después.
 
 
 **REQUISITOS DEL WINDOWS SERVER 2008**
