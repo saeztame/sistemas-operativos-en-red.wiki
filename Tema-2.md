@@ -16,6 +16,8 @@
 
 **7.Pon un ejemplo de un nombre completo de dominio.**
 
+    - Alejandro@tame.es
+
 **8.¿Es lo mismo un bosque que un árbol?**
 
   NO
@@ -35,3 +37,9 @@
 **13.¿Se puede instalar un controlador de dominio adicional a un controlador de dominio principal?**
 
 **14.¿Y un controlador de dominio adicional para un bosque?**
+
+**15.¿Que tipos de objetos se manejan normalmente en DA?**
+
+**16.¿De que forma se reconoce cada objeto en el sistema?**
+
+**17.¿Que tipos de usuarios podemos administrar desde la herramienta Administración de equipos
