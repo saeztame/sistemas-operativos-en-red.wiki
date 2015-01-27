@@ -23,3 +23,15 @@
  - Un bosque es el conjunto de árboles de dominio.
 
  - El árbol es el conjunto de dominios formado por el nombre de dominio raíz, que todo esto esta dentro del bosque..
+
+**9.¿Cuando se crea el dominio raíz en una organización?**
+
+**10.¿Quien contiene la configuración del bosque?**
+
+**11.Cuando agregamos nuevos dominios, ¿que tipo de elemento añadimos a la infraestructura de DA?**
+
+**12.Para crear una nueva estructura de dominio, ¿que pasos tenemos que seguir?**
+
+**13.¿Se puede instalar un controlador de dominio adicional a un controlador de dominio principal?**
+
+**14.¿Y un controlador de dominio adicional para un bosque?**
