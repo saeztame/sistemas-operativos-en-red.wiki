@@ -10,4 +10,16 @@
 
 6.¿Un grupo se considera unidad organizativa?
 
-7.Pon un ejemplo de un nombre completo de dominio
+- Un grupo es un conjunto de objetos del mismo tipo que se utilizan fundamentalmente para la asignación de derechos, ordenadores, unidades de almacenamiento.
+
+- Una unidad organizativa es una unidad jerárquica inferior del dominio, que puede estar compuesta por una serie de objetos y/o por otras unidades organizativas.
+
+7.Pon un ejemplo de un nombre completo de dominio.
+
+8.¿Es lo mismo un bosque que un árbol?
+
+  NO
+
+ - Un bosque es el conjunto de árboles de dominio.
+
+ - El árbol es el conjunto de dominios formado por el nombre de dominio raíz, que todo esto esta dentro del bosque..
