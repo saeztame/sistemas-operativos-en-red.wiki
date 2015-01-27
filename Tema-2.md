@@ -16,7 +16,7 @@
 
 **7.Pon un ejemplo de un nombre completo de dominio.**
 
-    - Alejandro@tame.es
+    - www.alejandro@tame.es
 
 **8.¿Es lo mismo un bosque que un árbol?**
 
