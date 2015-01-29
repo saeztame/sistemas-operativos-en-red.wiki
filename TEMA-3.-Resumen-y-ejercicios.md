@@ -10,4 +10,8 @@
 
 **6.¿Cuantos grupos podemos crear en un equipo con Directorio Activo?**
 
-7. Si eliminamos un grupo de usuarios, ¿Eliminamos los usuarios que pertenecen al mismo?
+**7. Si eliminamos un grupo de usuarios,¿eliminamos los usuarios que pertenecen al mismo?**
+
+   - Así, eliminaremos a los usuarios pero solo en ese grupo, si tuviéramos por ejemplo uno usuario en dos grupos,
+
+ el que queremos borrar y el que no, se borraría solo del grupo eliminado, en el otro seguiría estando.
