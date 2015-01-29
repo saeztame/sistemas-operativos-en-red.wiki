@@ -19,3 +19,15 @@
 **9.¿Podemos tener creadas dos grupos con el mismo nombre en dos unidades organizativas diferentes?**
 
 **10.¿Es obligatorio asignar una contraseña cuando se crea un usuario de Directorio Activo?**
+
+**11.¿Para qué sirve el nombre NetBios de un usuario de Directorio Activo?**
+
+**12.¿Qué ocurre si modificamos el login de un usuario de Directorio Activo?**
+
+**13.¿Se pueden crear dos usuarios con el mismo nombre pero con distinto login?**
+
+**14.Si una cuenta de usuario está deshabilitada, ¿este podrá iniciar sesión en el sistema?**
+
+**15.¿Es obligatorio configurar el servicio DNS para que los usuarios se puedan validar en el dominio?**
+
+**16¿Es necesario configurar el servicio DNS para establecer conectividad entre dominios sin relaciones de confianza?**
