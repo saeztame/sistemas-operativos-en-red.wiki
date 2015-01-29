@@ -31,3 +31,7 @@
 **15.¿Es obligatorio configurar el servicio DNS para que los usuarios se puedan validar en el dominio?**
 
 **16¿Es necesario configurar el servicio DNS para establecer conectividad entre dominios sin relaciones de confianza?**
+ 
+**17.¿Quiénes pueden establecer relaciones de confianza entre dominios?**
+
+**18.Si montamos una relación de confianza bidireccional del dominio1 con el dominio2 y del dominio2 con el dominio3, ¿que implicaciones tendrá este proceso?**
