@@ -12,6 +12,10 @@
 
 **7. Si eliminamos un grupo de usuarios,¿eliminamos los usuarios que pertenecen al mismo?**
 
-   - Así, eliminaremos a los usuarios pero solo en ese grupo, si tuviéramos por ejemplo uno usuario en dos grupos,
+   - Así, eliminaremos a los usuarios pero solo en ese grupo, si tuviéramos por ejemplo uno usuario en dos grupos, el que queremos borrar y el que no, se borraría solo del grupo eliminado, en el otro seguiría estando.
 
- el que queremos borrar y el que no, se borraría solo del grupo eliminado, en el otro seguiría estando.
+**8.¿Podemos añadir grupos a otros grupos de usuarios?**
+
+**9.¿Podemos tener creadas dos grupos con el mismo nombre en dos unidades organizativas diferentes?**
+
+**10.¿Es obligatorio asignar una contraseña cuando se crea un usuario de Directorio Activo?**
