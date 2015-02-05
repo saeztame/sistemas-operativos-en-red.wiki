@@ -16,7 +16,7 @@ Clave del producto:
 
 Pantalla de inicio de windows server 2008:
 
-![](http://i.gyazo.com/7762c4b43a3ca2a0e13b1e9309908e46.png
+![](http://i.gyazo.com/7762c4b43a3ca2a0e13b1e9309908e46.png)
 
 Una vez hemos entrado en Windows y vemos que todo esta correcto, la primera recomendación instalar el DCpromo, en el buscador de windows para que te instale el servidor de acceso remoto y el de DNS.
 
@@ -42,7 +42,7 @@ Creación de un usuario en windows server 2008:
 
 Conexión remota desde W7 a Windows server 2008:
 
-![]http://i.gyazo.com/6e341b6f84b542a9edd8260155b6b084.png)
+![](http://i.gyazo.com/6e341b6f84b542a9edd8260155b6b084.png)
 
 ![](http://i.gyazo.com/e0de2001b68b18673b67339ca22b29ce.png)
 
