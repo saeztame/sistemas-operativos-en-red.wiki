@@ -11,6 +11,9 @@ Clave del producto:
 
 ![](http://i.gyazo.com/9e3096b4756caa2b8388f91a98bae350.png)
 
+Una vez hemos entrado en Windows y vemos que todo esta correcto, la primera recomendación instalar el DCpromo, en el buscador de windows para que te instale el servidor de acceso remoto y el de DNS.
+
+![](http://i.gyazo.com/b66d419f1b655864d73d1bfa642fe6b9.png)
 Información básica del equipo:
 
 ![](http://i.gyazo.com/51e7fa166972ebca1d0f717f13a0e96d.png)
