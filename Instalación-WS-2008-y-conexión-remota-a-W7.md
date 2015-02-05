@@ -22,3 +22,7 @@ Cuando acabemos de instalar el DCpromo, cambiaremos el nombre de dominio:
 Información básica del equipo:
 
 ![](http://i.gyazo.com/51e7fa166972ebca1d0f717f13a0e96d.png)
+
+Creación de un usuario en windows server 2008:
+
+![](http://i.gyazo.com/9293e6e1062d8b4aa06293d0d25f7c7a.png)
