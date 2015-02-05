@@ -14,6 +14,11 @@ Clave del producto:
 Una vez hemos entrado en Windows y vemos que todo esta correcto, la primera recomendación instalar el DCpromo, en el buscador de windows para que te instale el servidor de acceso remoto y el de DNS.
 
 ![](http://i.gyazo.com/b66d419f1b655864d73d1bfa642fe6b9.png)
+
+Cuando acabemos de instalar el DCpromo, cambiaremos el nombre de dominio:
+
+![](http://i.gyazo.com/68753cf3141257c24ee6a577dd4f07e2.png)
+
 Información básica del equipo:
 
 ![](http://i.gyazo.com/51e7fa166972ebca1d0f717f13a0e96d.png)
