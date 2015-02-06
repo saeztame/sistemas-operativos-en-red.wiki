@@ -50,3 +50,8 @@ Conexión remota desde W7 a Windows server 2008:
 Y después de la instalación, la recompensa:
 
 ![](http://i.gyazo.com/9174d129448b265bdbcd776d5d64d213.png)
+
+
+loggin y contraseñas:
+
+![](http://i.gyazo.com/40eb41eb7087ce8f9586897afa330565.png)
