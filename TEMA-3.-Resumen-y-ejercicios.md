@@ -24,7 +24,11 @@ Da igual, en cualquier unidad organizativa sirve.
 
 **8.¿Podemos añadir grupos a otros grupos de usuarios?**
 
+SI
+
 **9.¿Podemos tener creadas dos grupos con el mismo nombre en dos unidades organizativas diferentes?**
+
+Lo normal, es que cuando repitas el nombre del grupo, no te deje crearlo porque ya existe.
 
 **10.¿Es obligatorio asignar una contraseña cuando se crea un usuario de Directorio Activo?**
 
