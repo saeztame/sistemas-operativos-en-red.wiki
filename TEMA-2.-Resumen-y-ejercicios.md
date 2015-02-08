@@ -1,12 +1,18 @@
 **1.¿Todos las versiones de Windows pueden trabajar en varias plataformas hardware?**
 
-si, tiene bastante portabilidad del sistema gracias a la gestión multiplataforma hardware a través de la abstracción del hardware que hace el núcleo del SO.
+Si, tiene bastante portabilidad del sistema gracias a la gestión multiplataforma hardware a través de la abstracción del hardware que hace el núcleo del SO.
 
 **2.¿Cuál es la característica que determina la portabilidad de estos SO?**
 
+La multitarea real.
+
 **3.¿Se puede iniciar Windows Server en modo seguro?**
 
+Claro, si pulsamos F8, antes de que el SO inicie, saldrá una pantalla donde habrán un par o 3 de opciones y una es " modo seguro ".
+
 **4. Si suspendemos el equipo y se corta el suministro de corriente eléctrica, ¿que ocurre en el sistema?.**
+
+Que al iniciarlo te saldrá la primera pantalla en negro con varias opciones: iniciar windows de forma normal o en modo seguro.
 
 **5.¿Es lo mismo un dominio que el Directorio Activo o Active Directory?**
 
