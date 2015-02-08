@@ -48,6 +48,8 @@ El directorio activo. Ya que es el que contiene todas las carpetas donde se guar
 
 **11.Cuando agregamos nuevos dominios, ¿que tipo de elemento añadimos a la infraestructura de DA?**
 
+Subdominios de otros dominios u otra infraestructura de árbol de dominio.
+
 **12.Para crear una nueva estructura de dominio, ¿que pasos tenemos que seguir?**
 
 Acceder a inicio y al dcpromo, crear un árbol  existente o nuevo árbol poner un FQDN y una contraseña.
