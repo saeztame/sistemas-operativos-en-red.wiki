@@ -64,6 +64,8 @@ SI
 
 **15.¿Que tipos de objetos se manejan normalmente en DA?**
 
+Usuarios globales, grupos, equipos, unidades organizativas..
+
 **16.¿De que forma se reconoce cada objeto en el sistema?**
 
 **17.¿Que tipos de usuarios podemos administrar desde la herramienta Administración de equipos
