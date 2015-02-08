@@ -16,6 +16,10 @@ Que al iniciarlo te saldrá la primera pantalla en negro con varias opciones: in
 
 **5.¿Es lo mismo un dominio que el Directorio Activo o Active Directory?**
 
+- Un dominio activo permite agrupar todos los objetos que se administran de forma estructurada y jerárquica.
+
+- Active directory un servicio de red que guarda información de los recursos de la red y permite el acceso de los usuarios y las aplicaciones a dichos recursos.
+
 **6.¿Un grupo se considera unidad organizativa?**
 
 - Un grupo es un conjunto de objetos del mismo tipo que se utilizan fundamentalmente para la asignación de derechos, ordenadores, unidades de almacenamiento.
