@@ -112,7 +112,7 @@
 
 **11¿Se puede instalar Windows 2008 R2 Server en particiones de tipo FAT32?**
 
-       
+       SI
 
 **12.Indica qué servicios o funciones están instalados en Windows 2008**
 
