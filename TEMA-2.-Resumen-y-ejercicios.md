@@ -1,5 +1,7 @@
 **1.¿Todos las versiones de Windows pueden trabajar en varias plataformas hardware?**
 
+si, tiene bastante portabilidad del sistema gracias a la gestión multiplataforma hardware a través de la abstracción del hardware que hace el núcleo del SO.
+
 **2.¿Cuál es la característica que determina la portabilidad de estos SO?**
 
 **3.¿Se puede iniciar Windows Server en modo seguro?**
