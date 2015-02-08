@@ -40,7 +40,11 @@ Que al iniciarlo te saldrá la primera pantalla en negro con varias opciones: in
 
 **9.¿Cuando se crea el dominio raíz en una organización?**
 
+Cuando se crea el directorio activo, ya que tienes que crear dicho dominio raíz.
+
 **10.¿Quien contiene la configuración del bosque?**
+
+El directorio activo. Ya que es el que contiene todas las carpetas donde se guarda la información del dominio.
 
 **11.Cuando agregamos nuevos dominios, ¿que tipo de elemento añadimos a la infraestructura de DA?**
 
