@@ -68,4 +68,12 @@ Usuarios globales, grupos, equipos, unidades organizativas..
 
 **16.¿De que forma se reconoce cada objeto en el sistema?**
 
-**17.¿Que tipos de usuarios podemos administrar desde la herramienta Administración de equipos
+Con un número o identificación de equipo de forma única
+
+**17.¿Que tipos de usuarios podemos administrar desde la herramienta Administración de equipos?**
+
+Usuarios locales
+
+**18.¿Es necesario configurar el servicio DNS para dar de alta un controlador de dominio en Windows server?**
+
+No es necesario pero es aconsejable instalarlo para que nos resuelva los nombres de nuestro dominio
