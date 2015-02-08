@@ -56,7 +56,11 @@ Acceder a inicio y al dcpromo, crear un árbol  existente o nuevo árbol poner u
 
 **13.¿Se puede instalar un controlador de dominio adicional a un controlador de dominio principal?**
 
+SI
+
 **14.¿Y un controlador de dominio adicional para un bosque?**
+
+SI
 
 **15.¿Que tipos de objetos se manejan normalmente en DA?**
 
