@@ -34,6 +34,8 @@ Lo normal, es que cuando repitas el nombre del grupo, no te deje crearlo porque 
 
 **10.¿Es obligatorio asignar una contraseña cuando se crea un usuario de Directorio Activo?**
 
+De normal no puede haber un usuario sin su contraseña..
+
 **11.¿Para qué sirve el nombre NetBios de un usuario de Directorio Activo?**
 
 **12.¿Qué ocurre si modificamos el login de un usuario de Directorio Activo?**
