@@ -38,6 +38,8 @@ De normal no puede haber un usuario sin su contraseña..
 
 **11.¿Para qué sirve el nombre NetBios de un usuario de Directorio Activo?**
 
+Para una identificación.
+
 **12.¿Qué ocurre si modificamos el login de un usuario de Directorio Activo?**
 
 **13.¿Se pueden crear dos usuarios con el mismo nombre pero con distinto login?**
