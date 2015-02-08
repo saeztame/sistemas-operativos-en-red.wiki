@@ -1,12 +1,20 @@
 **1.¿Con que herramienta crearemos usuarios en un equipo Windows Server que ha sido promovido al controlador de dominio?**
 
+Botón de inicio, luego herramientas administrativas y después en Administración de equipos.
+
 **2.¿En que equipo de la red podrán iniciar sesión estos usuarios?**
+
+En una red local
 
 **3.Cuando tenemos promovido un equipo Windows Server a controlador de dominio, ¿podemos crear usuarios locales para iniciar sesión en el equipo?**
 
 **4.¿Desde dónde podemos crear grupos en el Directorio Activo?**
 
+En la parte de los usuarios y grupos del active directory
+
 **5.¿Es necesario crear los grupos e la unidad organizativa en la que vienen creados los grupos integrados en el sistema.?**
+
+Da igual, en cualquier unidad organizativa sirve.
 
 **6.¿Cuantos grupos podemos crear en un equipo con Directorio Activo?**
 
