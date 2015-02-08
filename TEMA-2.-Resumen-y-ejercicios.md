@@ -50,6 +50,8 @@ El directorio activo. Ya que es el que contiene todas las carpetas donde se guar
 
 **12.Para crear una nueva estructura de dominio, ¿que pasos tenemos que seguir?**
 
+Acceder a inicio y al dcpromo, crear un árbol  existente o nuevo árbol poner un FQDN y una contraseña.
+
 **13.¿Se puede instalar un controlador de dominio adicional a un controlador de dominio principal?**
 
 **14.¿Y un controlador de dominio adicional para un bosque?**
