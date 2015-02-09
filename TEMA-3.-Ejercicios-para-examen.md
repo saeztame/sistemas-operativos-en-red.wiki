@@ -8,6 +8,8 @@ En una red local
 
 **3.Cuando tenemos promovido un equipo Windows Server a controlador de dominio, ¿podemos crear usuarios locales para iniciar sesión en el equipo?**
 
+No, locales no
+
 **4.¿Desde dónde podemos crear grupos en el Directorio Activo?**
 
 En la parte de los usuarios y grupos del active directory
