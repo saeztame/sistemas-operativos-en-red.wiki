@@ -48,6 +48,8 @@ Que se cambiara el nombre de inicio de sesión.
 
 **13.¿Se pueden crear dos usuarios con el mismo nombre pero con distinto login?**
 
+No, el nombre nunca puede ser el mismo.
+
 **14.Si una cuenta de usuario está deshabilitada, ¿este podrá iniciar sesión en el sistema?**
 
 No, las cuentas deshabitadas no están operativas dentro del sistema.
