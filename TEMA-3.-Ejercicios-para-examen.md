@@ -59,6 +59,8 @@ No, las cuentas deshabitadas no están operativas dentro del sistema.
 No, no es necesario, ya que el dominio ya te lo esta validando gracias al Active Directory. 
 
 **16¿Es necesario configurar el servicio DNS para establecer conectividad entre dominios sin relaciones de confianza?**
+
+Si, porque para poder establecer una relación de confianza habrá que tener configurados los reenviadores del servicio dns.
  
 **17.¿Quiénes pueden establecer relaciones de confianza entre dominios?**
 
