@@ -56,6 +56,8 @@ No, las cuentas deshabitadas no están operativas dentro del sistema.
 
 **15.¿Es obligatorio configurar el servicio DNS para que los usuarios se puedan validar en el dominio?**
 
+No, no es necesario, ya que el dominio ya te lo esta validando gracias al Active Directory. 
+
 **16¿Es necesario configurar el servicio DNS para establecer conectividad entre dominios sin relaciones de confianza?**
  
 **17.¿Quiénes pueden establecer relaciones de confianza entre dominios?**
