@@ -66,4 +66,6 @@ El / Los Administradores de red.
 
 **18.Si montamos una relación de confianza bidireccional del dominio1 con el dominio2 y del dominio2 con el dominio3, ¿que implicaciones tendrá este proceso?**
 
+Que al juntar de alguna manera a los 3, el 1 con el 2 pero el 2 con el 3, tendrán relación de confianza entre ellos.
+
 **19.¿Cuántas plantillas de usuario se pueden crear en Directorio Activo?**
