@@ -24,6 +24,8 @@ NO
 
 **7.¿El inicio de sesión yaiza@midominio.es es un nombre de inicio de sesión válido?¿En que tipo de cliente Windows?**
 
+Si, si que es válido y se que funciona con windows xp, vista y 7.
+
 **8. Si hemos iniciado sesión en un dominio, ¿podemos iniciar una segunda sesión con otro usuario en modo local?**
 
 Solo se podrá iniciar sesión cuando primero cerremos la anterior que esta conectada.
