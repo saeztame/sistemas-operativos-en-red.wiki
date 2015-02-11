@@ -6,7 +6,12 @@
 
 **DNS o Domain Name System** (Sistema de nombres de dominio): es un sistema de nomenclatura jerárquica para ordenadores, servicios o cualquier recurso que forme parte de una red pública o privada.
 
+**FQDN** (Fully Qualifed Domain Name): Este es el nombre que lo identifica dentro del dominio, constara de dos partes : nombre de NetBios del equipo y nombre DNS del dominio (server.tame.es).
 
+
+Unidad Organizativa: es la unidad jerárquica inferior al dominio y que puede estar compuesta por una serie de objetos y/o por otras Unid Org.. Las unidades organizativas son contenedores del Directorio Activo.
+
+**Grupos**: conjunto de objetos del mismo tipo que se utilizan fundamentalmente para la asignación de derechos de acceso a los recursos.
 
 
 
