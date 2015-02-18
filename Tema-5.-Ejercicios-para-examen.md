@@ -44,6 +44,8 @@ El usuario tendrá 1MB para todo. (entre las dos ocuparan máximo 1mb)
 
 **12.¿De qué formas podemos ejecutar el administrador de tareas en Windows Server?**
 
+Tecleando Control+Alt+Supr podremos acceder al Adminis­trador de tareas, para controlar y gestionar los procesos del sistema.
+
 **13.¿Cómo se puede detener un proceso en Windows Server?**
 
 **14.¿Se pueden detener todos los servicios que están en ejecución en Windows Server?**
