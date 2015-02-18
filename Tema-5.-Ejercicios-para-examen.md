@@ -1,26 +1,27 @@
-1.¿Se pueden asignar perfiles móviles a todos los usuarios del dominio?
+**1.¿Se pueden asignar perfiles móviles a todos los usuarios del dominio?**
 
 Cada perfil local tiene una serie de características sino coinciden en el dominio, no se podrá, si es así, si que se lograra.
 
-2.¿Se pueden asignar perfiles móviles a usuarios locales de un cliente Windows integrado en un dominio?
+**2.¿Se pueden asignar perfiles móviles a usuarios locales de un cliente Windows integrado en un dominio?**
 
 No, trabajaran los usuarios globales como si fueran los locales, con características adecuadas al dominio.
 
-3.¿Dónde se guardan los perfiles móviles de usuario, en el equipo cliente o en el servidor?
+**3.¿Dónde se guardan los perfiles móviles de usuario, en el equipo cliente o en el servidor?**
 
 En el servidor 
 
-4.¿Qué indica la variable de entorno %username%?
+**4.¿Qué indica la variable de entorno %username%?**
+
+Indicara el nombre con el que se creara el perfil dentro de la carpeta Perfiles
+
+**5.¿Que tipo de memoria es la que conviene optimizar en un sistema con Windows Server?**
+
+**6.¿Se puede modificar la ubicación del archivo de paginación en Windows Server?**
 
 
-5.¿Que tipo de memoria es la que conviene optimizar en un sistema con Windows Server
+**7.¿En qué disco es conveniente ubicar el archivo de paginación de Windows server?**
 
-6.¿Se puede modificar la ubicación del archivo de paginación en Windows Server?
-
-
-7.¿En qué disco es conveniente ubicar el archivo de paginación de Windows server?
-
-8.¿Que usuarios pueden administrar la gestión de cuotas de disco?
+**8.¿Que usuarios pueden administrar la gestión de cuotas de disco?**
 
 9.¿Cuánto espacio de disco puede utilizar cualquier usuario del dominio sobre un recurso compartido que está en el controlador de dominio?
 
