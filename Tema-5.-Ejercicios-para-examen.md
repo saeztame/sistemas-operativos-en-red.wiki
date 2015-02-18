@@ -8,20 +8,27 @@ No, trabajaran los usuarios globales como si fueran los locales, con caracterís
 
 **3.¿Dónde se guardan los perfiles móviles de usuario, en el equipo cliente o en el servidor?**
 
-En el servidor 
+En el servidor.
 
 **4.¿Qué indica la variable de entorno %username%?**
 
-Indicara el nombre con el que se creara el perfil dentro de la carpeta Perfiles
+Indicara el nombre con el que se creara el perfil dentro de la carpeta /Perfiles.
 
 **5.¿Que tipo de memoria es la que conviene optimizar en un sistema con Windows Server?**
 
+Para intentar que vaya mas ligero, es optimizar la memoria virtual.
+
 **6.¿Se puede modificar la ubicación del archivo de paginación en Windows Server?**
 
+Si es posible lo ubicaremos en otro disco duro diferente, siempre y cuando sea al menos de las mismas características.
 
 **7.¿En qué disco es conveniente ubicar el archivo de paginación de Windows server?**
 
+En un disco duro donde no este el SO. 
+
 **8.¿Que usuarios pueden administrar la gestión de cuotas de disco?**
+
+
 
 9.¿Cuánto espacio de disco puede utilizar cualquier usuario del dominio sobre un recurso compartido que está en el controlador de dominio?
 
