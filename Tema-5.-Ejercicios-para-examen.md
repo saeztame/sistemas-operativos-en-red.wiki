@@ -30,28 +30,34 @@ En un disco duro donde no este el SO.
 
 El administrador/es
 
-9.¿Cuánto espacio de disco puede utilizar cualquier usuario del dominio sobre un recurso compartido que está en el controlador de dominio?
+**9.¿Cuánto espacio de disco puede utilizar cualquier usuario del dominio sobre un recurso compartido que está en el controlador de dominio?**
 
 Pues el espacio que el administrador halla decidido.
 
-10.¿De qué forma podemos saber cuándo un usuario ha excedido la cuota de disco que tiene asignado?
+**10.¿De qué forma podemos saber cuándo un usuario ha excedido la cuota de disco que tiene asignado?**
 
-11.Si un usuario tiene acceso a dos carpetas del controlador de dominio y tiene una cuota de disco de 1 MB, ¿cuánta información podrá almacenar en cada carpeta?
+Cuando ponemos un limite, le saltara un aviso de que le queda poco o a excedido la cuota.
 
-12.¿De qué formas podemos ejecutar el administrador de tareas en Windows Server?
+**11.Si un usuario tiene acceso a dos carpetas del controlador de dominio y tiene una cuota de disco de 1 MB, ¿cuánta información podrá almacenar en cada carpeta?**
 
-13.¿Cómo se puede detener un proceso en Windows Server?
+El usuario tendrá 1MB para todo. (entre las dos ocuparan máximo 1mb)
 
-14.¿Se pueden detener todos los servicios que están en ejecución en Windows Server?
+**12.¿De qué formas podemos ejecutar el administrador de tareas en Windows Server?**
 
-15.Si un servicio no se puede detener, ¿a qué puede ser debido?
+**13.¿Cómo se puede detener un proceso en Windows Server?**
 
-16.¿En qué ubicaciones se pueden hacer copias de seguridad completas de Windows Server?
+**14.¿Se pueden detener todos los servicios que están en ejecución en Windows Server?**
 
-17.¿Para que se etiqueta un disco de copia de seguridad en Windows Server?
+**15.Si un servicio no se puede detener, ¿a qué puede ser debido?**
 
-18.¿Podemos restaurar una copia de seguridad completa en otro equipo distinto pero de idénticas características a aquel en el que se realizó una copia de seguridad completa del Windows Server?
+**16.¿En qué ubicaciones se pueden hacer copias de seguridad completas de Windows Server?**
 
-19.¿Es conveniente programar tareas en un equipo que utilizamos muy de vez en cuando?
+**17.¿Para que se etiqueta un disco de copia de seguridad en Windows Server?**
 
-20.¿Se pueden asociar las tareas programadas a eventos del sistema? Sí
+**18.¿Podemos restaurar una copia de seguridad completa en otro equipo distinto pero de idénticas características a aquel en el que se realizó una copia de seguridad completa del Windows Server?**
+
+**19.¿Es conveniente programar tareas en un equipo que utilizamos muy de vez en cuando?**
+
+20.¿Se pueden asociar las tareas programadas a eventos del sistema? 
+
+Si, se puede.
