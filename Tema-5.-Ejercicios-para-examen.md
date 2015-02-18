@@ -48,6 +48,8 @@ Tecleando Control+Alt+Supr podremos acceder al Adminis­trador de tareas, para c
 
 **13.¿Cómo se puede detener un proceso en Windows Server?**
 
+Pues abriendo el administrador de tareas y en procesos: finalizar proceso
+
 **14.¿Se pueden detener todos los servicios que están en ejecución en Windows Server?**
 
 **15.Si un servicio no se puede detener, ¿a qué puede ser debido?**
