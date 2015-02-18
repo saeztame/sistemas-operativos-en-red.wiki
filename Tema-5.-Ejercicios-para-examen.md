@@ -52,7 +52,11 @@ Pues abriendo el administrador de tareas y en procesos: finalizar proceso
 
 **14.¿Se pueden detener todos los servicios que están en ejecución en Windows Server?**
 
+NO
+
 **15.Si un servicio no se puede detener, ¿a qué puede ser debido?**
+
+Es que se ha bloqueado, estamos utilizándolo o en segundo plano.
 
 **16.¿En qué ubicaciones se pueden hacer copias de seguridad completas de Windows Server?**
 
