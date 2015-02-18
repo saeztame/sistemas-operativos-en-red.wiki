@@ -28,9 +28,11 @@ En un disco duro donde no este el SO.
 
 **8.¿Que usuarios pueden administrar la gestión de cuotas de disco?**
 
-
+El administrador/es
 
 9.¿Cuánto espacio de disco puede utilizar cualquier usuario del dominio sobre un recurso compartido que está en el controlador de dominio?
+
+Pues el espacio que el administrador halla decidido.
 
 10.¿De qué forma podemos saber cuándo un usuario ha excedido la cuota de disco que tiene asignado?
 
